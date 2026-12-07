@@ -12,6 +12,9 @@ jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      # This repository advertises SHA-256 objects over Git transport.
+      GIT_DEFAULT_HASH: sha256
     steps:
       - uses: actions/checkout@v5
         with:
