@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lectura-translation-service",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-31",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "OPENAI_TRANSLATION_MODEL": "gpt-5.4-mini",
+    "OPENAI_EMBEDDING_MODEL": "text-embedding-3-small",
+    "TRANSLATION_PROMPT_VERSION": "translation-service-v2",
+    "LECTURA_RATE_LIMIT_REQUESTS": "30",
+    "LECTURA_RATE_LIMIT_WINDOW_MS": "300000",
+    "LECTURA_DAILY_SPEND_CAP_USD": "1"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lectura-translation-data",
+      "database_id": "REPLACE_WITH_D1_DATABASE_ID"
+    }
+  ],
+  "vectorize": [
+    {
+      "binding": "VECTOR_INDEX",
+      "index_name": "lectura-translation"
+    }
+  ]
+}

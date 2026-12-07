@@ -1,0 +1,667 @@
+{
+  "verifiedWords": 11048,
+  "senseOrderVerified": true,
+  "analysisOrderVerified": true,
+  "readerSamples": [
+    {
+      "word": "al",
+      "words": [
+        {
+          "source": "al",
+          "translation": "contraction of a + el, literally “at the, to the”",
+          "standaloneMeaning": "contraction of a + el, literally “at the, to the”",
+          "meanings": [
+            "contraction of a + el, literally “at the, to the”",
+            "(followed by a verb) upon"
+          ],
+          "grammar": {
+            "gender": null,
+            "number": null,
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "al",
+          "partOfSpeech": "contraction",
+          "form": "",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/al#Spanish"
+        }
+      ]
+    },
+    {
+      "word": "del",
+      "words": [
+        {
+          "source": "del",
+          "translation": "of the, from the (+ a masculine noun in singular).",
+          "standaloneMeaning": "of the, from the (+ a masculine noun in singular).",
+          "meanings": [
+            "of the, from the (+ a masculine noun in singular)."
+          ],
+          "grammar": {
+            "gender": null,
+            "number": null,
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "del",
+          "partOfSpeech": "contraction",
+          "form": "",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/del#Spanish"
+        }
+      ]
+    },
+    {
+      "word": "me",
+      "words": [
+        {
+          "source": "me",
+          "translation": "(personal) accusative of yo: me",
+          "standaloneMeaning": "(personal) accusative of yo: me",
+          "meanings": [
+            "(personal) accusative of yo: me",
+            "(personal, dative pronoun) dative of yo: to me, for me",
+            "(personal, reflexive pronoun) reflexive of yo: myself"
+          ],
+          "grammar": {
+            "gender": null,
+            "number": null,
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "yo",
+          "partOfSpeech": "pronoun",
+          "form": "",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/me#Spanish"
+        },
+        {
+          "source": "me",
+          "translation": "(colloquial, Latin America) Used as an emphatic pronoun or as an expletive.",
+          "standaloneMeaning": "(colloquial, Latin America) Used as an emphatic pronoun or as an expletive.",
+          "meanings": [
+            "(colloquial, Latin America) Used as an emphatic pronoun or as an expletive."
+          ],
+          "grammar": {
+            "gender": null,
+            "number": null,
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "me",
+          "partOfSpeech": "pronoun",
+          "form": "",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/me#Spanish"
+        }
+      ]
+    },
+    {
+      "word": "nos",
+      "words": [
+        {
+          "source": "nos",
+          "translation": "dative of nosotros: to us, for us",
+          "standaloneMeaning": "dative of nosotros: to us, for us",
+          "meanings": [
+            "dative of nosotros: to us, for us",
+            "accusative of nosotros: us",
+            "(reflexive pronoun) reflexive of nosotros: ourselves; each other"
+          ],
+          "grammar": {
+            "gender": null,
+            "number": null,
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "nosotros",
+          "partOfSpeech": "pronoun",
+          "form": "",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/nos#Spanish"
+        },
+        {
+          "source": "nos",
+          "translation": "no (base meaning)",
+          "standaloneMeaning": "no (base meaning)",
+          "meanings": [
+            "no (base meaning)"
+          ],
+          "grammar": {
+            "gender": "masculine",
+            "number": "plural",
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "no",
+          "partOfSpeech": "noun",
+          "form": "masculine · plural",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/nos#Spanish"
+        },
+        {
+          "source": "nos",
+          "translation": "number (counting) (base meaning)",
+          "standaloneMeaning": "number (counting) (base meaning)",
+          "meanings": [
+            "number (counting) (base meaning)",
+            "musical number (base meaning)",
+            "(grammar) number (base meaning)",
+            "(colloquial) spectacle (base meaning)",
+            "(military) man, soldier (base meaning)"
+          ],
+          "grammar": {
+            "gender": "masculine",
+            "number": "plural",
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "número",
+          "partOfSpeech": "noun",
+          "form": "masculine · plural",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/nos#Spanish"
+        }
+      ]
+    },
+    {
+      "word": "lo",
+      "words": [
+        {
+          "source": "lo",
+          "translation": "accusative of él and usted (when referring to a man), and a variant of ello in many constructions; him, you (formal), it, that",
+          "standaloneMeaning": "accusative of él and usted (when referring to a man), and a variant of ello in many constructions; him, you (formal), it, that",
+          "meanings": [
+            "accusative of él and usted (when referring to a man), and a variant of ello in many constructions; him, you (formal), it, that"
+          ],
+          "grammar": {
+            "gender": null,
+            "number": null,
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "lo",
+          "partOfSpeech": "pronoun",
+          "form": "",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/lo#Spanish"
+        },
+        {
+          "source": "lo",
+          "translation": "neuter definite article used only before nominalized adjectives: the, that which is",
+          "standaloneMeaning": "neuter definite article used only before nominalized adjectives: the, that which is",
+          "meanings": [
+            "neuter definite article used only before nominalized adjectives: the, that which is"
+          ],
+          "grammar": {
+            "gender": null,
+            "number": null,
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "lo",
+          "partOfSpeech": "article",
+          "form": "",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/lo#Spanish"
+        }
+      ]
+    },
+    {
+      "word": "ellos",
+      "words": [
+        {
+          "source": "ellos",
+          "translation": "they, them",
+          "standaloneMeaning": "they, them",
+          "meanings": [
+            "they, them"
+          ],
+          "grammar": {
+            "gender": "masculine",
+            "number": "plural",
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "él",
+          "partOfSpeech": "pronoun",
+          "form": "masculine · plural",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/ellos#Spanish"
+        }
+      ]
+    },
+    {
+      "word": "sí",
+      "words": [
+        {
+          "source": "sí",
+          "translation": "yes, yeah, (used to respond affirmatively to a question, used both informally and formally)",
+          "standaloneMeaning": "yes, yeah, (used to respond affirmatively to a question, used both informally and formally)",
+          "meanings": [
+            "yes, yeah, (used to respond affirmatively to a question, used both informally and formally)",
+            "Used to give positive emphasis to a verb, which is often replaced. Functions similarly to English do."
+          ],
+          "grammar": {
+            "gender": null,
+            "number": null,
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "sí",
+          "partOfSpeech": "particle",
+          "form": "",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/s%C3%AD#Spanish"
+        },
+        {
+          "source": "sí",
+          "translation": "(Spain) hello? (used when answering a phone call)",
+          "standaloneMeaning": "(Spain) hello? (used when answering a phone call)",
+          "meanings": [
+            "(Spain) hello? (used when answering a phone call)"
+          ],
+          "grammar": {
+            "gender": null,
+            "number": null,
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "sí",
+          "partOfSpeech": "interjection",
+          "form": "",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/s%C3%AD#Spanish"
+        },
+        {
+          "source": "sí",
+          "translation": "yes; aye, ay; approbation, acceptance",
+          "standaloneMeaning": "yes; aye, ay; approbation, acceptance",
+          "meanings": [
+            "yes; aye, ay; approbation, acceptance"
+          ],
+          "grammar": {
+            "gender": "masculine",
+            "number": null,
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "sí",
+          "partOfSpeech": "noun",
+          "form": "masculine",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/s%C3%AD#Spanish"
+        },
+        {
+          "source": "sí",
+          "translation": "prepositional form of se — (in the third person proper, with él/ellos/etc.) himself, herself, itself, themself, themselves",
+          "standaloneMeaning": "prepositional form of se — (in the third person proper, with él/ellos/etc.) himself, herself, itself, themself, themselves",
+          "meanings": [
+            "prepositional form of se — (in the third person proper, with él/ellos/etc.) himself, herself, itself, themself, themselves",
+            "prepositional form of se — (in the third-personal second person, with usted(es)) yourself, yourselves"
+          ],
+          "grammar": {
+            "gender": null,
+            "number": null,
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "sí",
+          "partOfSpeech": "pronoun",
+          "form": "",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/s%C3%AD#Spanish"
+        }
+      ]
+    },
+    {
+      "word": "si",
+      "words": [
+        {
+          "source": "si",
+          "translation": "if, whether",
+          "standaloneMeaning": "if, whether",
+          "meanings": [
+            "if, whether",
+            "(often after pero) points out a contradiction (and often implies that it's obvious or that it's easy to find out about)"
+          ],
+          "grammar": {
+            "gender": null,
+            "number": null,
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "si",
+          "partOfSpeech": "conjunction",
+          "form": "",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/si#Spanish"
+        }
+      ]
+    },
+    {
+      "word": "él",
+      "words": [
+        {
+          "source": "él",
+          "translation": "he, him, masculine personal third person subject and disjunctive pronoun (used as a subject and after prepositions)",
+          "standaloneMeaning": "he, him, masculine personal third person subject and disjunctive pronoun (used as a subject and after prepositions)",
+          "meanings": [
+            "he, him, masculine personal third person subject and disjunctive pronoun (used as a subject and after prepositions)",
+            "it, masculine non-personal third-person subject and disjunctive pronoun (usually used after prepositions to refer to masculine nouns)"
+          ],
+          "grammar": {
+            "gender": "masculine",
+            "number": "singular",
+            "tense": null,
+            "mood": null,
+            "person": "third-person"
+          },
+          "lemma": "él",
+          "partOfSpeech": "pronoun",
+          "form": "masculine · singular · third-person",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/%C3%A9l#Spanish"
+        }
+      ]
+    },
+    {
+      "word": "el",
+      "words": [
+        {
+          "source": "el",
+          "translation": "masculine singular definite article; the",
+          "standaloneMeaning": "masculine singular definite article; the",
+          "meanings": [
+            "masculine singular definite article; the"
+          ],
+          "grammar": {
+            "gender": "masculine",
+            "number": "singular",
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "el",
+          "partOfSpeech": "article",
+          "form": "masculine · singular",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/el#Spanish"
+        },
+        {
+          "source": "el",
+          "translation": "feminine singular definite article used before nouns which start with a stressed /a/:",
+          "standaloneMeaning": "feminine singular definite article used before nouns which start with a stressed /a/:",
+          "meanings": [
+            "feminine singular definite article used before nouns which start with a stressed /a/:"
+          ],
+          "grammar": {
+            "gender": "feminine",
+            "number": "singular",
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "el",
+          "partOfSpeech": "article",
+          "form": "feminine · singular",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/el#Spanish"
+        }
+      ]
+    },
+    {
+      "word": "fui",
+      "words": [
+        {
+          "source": "fui",
+          "translation": "(intransitive) to go (away from speaker and listener) (base meaning)",
+          "standaloneMeaning": "(intransitive) to go (away from speaker and listener) (base meaning)",
+          "meanings": [
+            "(intransitive) to go (away from speaker and listener) (base meaning)",
+            "(said of things or people, intransitive) to be suitable or apt for its purpose, to match or suit well (of clothing) (base meaning)",
+            "(intransitive) to head towards or lead to a place away from the speaker (base meaning)",
+            "(said of a thing, intransitive) to extend in time or space, from one point to another (base meaning)",
+            "(intransitive, card games) to play (base meaning)",
+            "(intransitive) to approach or consider (something) from a specific angle, or to direct attention towards a particular goal (base meaning)",
+            "(preceding the gerund of a verb, intransitive) denotes an ongoing action with a sense of progression or movement through space or time; to go on (doing something), to carry on, to keep on (base meaning)",
+            "(preceding the gerund of a verb, intransitive) an action or process is beginning to occur or unfold; to grow (dark), get (cloudy) (base meaning)",
+            "(colloquial, commonly paired with pues, intransitive) used ironically with certain adjectives or passive participles (base meaning)",
+            "(auxiliary) used with the past participle of reflexive verbs to indicate being in a state caused by the verb (base meaning)",
+            "whether something works or not (base meaning)",
+            "to look, to be dressed (base meaning)",
+            "to be about (a movie, a series, a game, a book, etc) (base meaning)",
+            "(auxiliary) to be going to; used to convey the near future tense [with a (+ infinitive) ‘do something’] (base meaning)",
+            "(intransitive, said of a thing, especially a sum of money) to be staked or bet in a dispute or competition (only used in the third-person plural present indicative form van to entice someone to engage in a bet) (base meaning)",
+            "(intransitive) used with a hortative value to encourage or urge action; let's (base meaning)",
+            "(intransitive, imperfective only) to habitually happen on a specific day or occasion; to habitually go (base meaning)",
+            "(intransitive) used to describe the manner in which someone behaves or acts under specific conditions [with con (+ abstract noun)] (base meaning)",
+            "(intransitive) indicates an inclination towards a particular profession or career path, especially one that is perceived in other people based on their current skills or personality (base meaning)",
+            "(intransitive) indicates the pursuit of a particular career or vocation [with por ‘career or vocation’] (base meaning)"
+          ],
+          "grammar": {
+            "gender": null,
+            "number": "singular",
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": "first-person"
+          },
+          "lemma": "ir",
+          "partOfSpeech": "verb",
+          "form": "singular · preterite · indicative · first-person",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/fui#Spanish"
+        },
+        {
+          "source": "fui",
+          "translation": "(copulative) to be (essentially or identified as) (base meaning)",
+          "standaloneMeaning": "(copulative) to be (essentially or identified as) (base meaning)",
+          "meanings": [
+            "(copulative) to be (essentially or identified as) (base meaning)",
+            "(auxiliary) to be (in the passive voice sense) (base meaning)",
+            "(impersonal) to exist; to occur (base meaning)"
+          ],
+          "grammar": {
+            "gender": null,
+            "number": "singular",
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": "first-person"
+          },
+          "lemma": "ser",
+          "partOfSpeech": "verb",
+          "form": "singular · preterite · indicative · first-person",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/fui#Spanish"
+        }
+      ]
+    },
+    {
+      "word": "estaban",
+      "words": [
+        {
+          "source": "estaban",
+          "translation": "(copulative, intransitive) to be (have a temporary or permanent location in space) (base meaning)",
+          "standaloneMeaning": "(copulative, intransitive) to be (have a temporary or permanent location in space) (base meaning)",
+          "meanings": [
+            "(copulative, intransitive) to be (have a temporary or permanent location in space) (base meaning)",
+            "(intransitive) to be present (base meaning)",
+            "(copulative, intransitive) to be (denotes a copula, in a transient fashion) (base meaning)",
+            "(auxiliary) to be (auxiliary verb for the progressive/continuous aspect, preceding the gerund of the verb) (base meaning)",
+            "(intransitive, auxiliary) to be in a state (in a passive voice sense) (base meaning)",
+            "(reflexive, followed by adjective) to be, stay (denotes a copula, in a transient fashion) (base meaning)",
+            "(intransitive) to be (still) [with por (+ infinitive) ‘to be done’] (base meaning)",
+            "(intransitive) to be in a long-term state (in specific idioms) (base meaning)"
+          ],
+          "grammar": {
+            "gender": null,
+            "number": "plural",
+            "tense": "imperfect",
+            "mood": "indicative",
+            "person": "third-person"
+          },
+          "lemma": "estar",
+          "partOfSpeech": "verb",
+          "form": "plural · imperfect · indicative · third-person",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/estaban#Spanish"
+        }
+      ]
+    },
+    {
+      "word": "gato",
+      "words": [
+        {
+          "source": "gato",
+          "translation": "cat (unspecified gender)",
+          "standaloneMeaning": "cat (unspecified gender)",
+          "meanings": [
+            "cat (unspecified gender)",
+            "tomcat, gib (male cat)",
+            "(Mexico) servant",
+            "C-clamp",
+            "jack (mechanical device)",
+            "(Mexico) tic-tac-toe",
+            "(colloquial) Madrilenian (a person from Madrid)",
+            "(Costa Rica) person with blue or green eyes",
+            "(Costa Rica) rectangular cake made of two layers joined by jam in the middle",
+            "(vulgar, slang, Argentina) a prostitute woman"
+          ],
+          "grammar": {
+            "gender": "masculine",
+            "number": null,
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "gato",
+          "partOfSpeech": "noun",
+          "form": "masculine",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/gato#Spanish"
+        }
+      ]
+    },
+    {
+      "word": "tengo",
+      "words": [
+        {
+          "source": "tengo",
+          "translation": "(transitive, literally) to have; to possess (base meaning)",
+          "standaloneMeaning": "(transitive, literally) to have; to possess (base meaning)",
+          "meanings": [
+            "(transitive, literally) to have; to possess (base meaning)",
+            "(transitive) to have; to possess; to be (a condition or quality) (base meaning)",
+            "(transitive) to hold; to grasp (base meaning)",
+            "(transitive) to contain; to hold (e.g. to \"hold the power to\", \"hold the key\", \"hold a clue\", \"hold the truth\", \"have a hold on\", \"hold in store\", \"hold all the cards\", \"hold in high regard\", etc.) (base meaning)",
+            "(transitive) to have; to feel (internally) (base meaning)",
+            "(transitive) to make to feel (base meaning)",
+            "(transitive) to have (a measure or age) (base meaning)",
+            "to have to [with que (+ infinitive)] (base meaning)",
+            "to have to [with que (+ infinitive)] — (in the negative) do not have to (base meaning)",
+            "to have to [with que (+ infinitive)] — (in the negative) must not (base meaning)",
+            "to get (e.g. to get a minute, to get an idea, to get a chance, to get a concussion/bruise/headache, to get in an accident, to get a place, to get a view of, to get a meeting, to get a vision, etc.) (base meaning)",
+            "to keep; to bear (in certain phrases; e.g. to bear in mind, bear a resemblance, keep a journal/diary, keep around something or someone) (base meaning)",
+            "to make (in a few select phrases) (base meaning)",
+            "(reflexive) to be taken (usually has deber for an auxiliary verb when used) (base meaning)"
+          ],
+          "grammar": {
+            "gender": null,
+            "number": "singular",
+            "tense": "present",
+            "mood": "indicative",
+            "person": "first-person"
+          },
+          "lemma": "tener",
+          "partOfSpeech": "verb",
+          "form": "singular · present · indicative · first-person",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/tengo#Spanish"
+        }
+      ]
+    },
+    {
+      "word": "tener",
+      "words": [
+        {
+          "source": "tener",
+          "translation": "(transitive, literally) to have; to possess",
+          "standaloneMeaning": "(transitive, literally) to have; to possess",
+          "meanings": [
+            "(transitive, literally) to have; to possess",
+            "(transitive) to have; to possess; to be (a condition or quality)",
+            "(transitive) to hold; to grasp",
+            "(transitive) to contain; to hold (e.g. to \"hold the power to\", \"hold the key\", \"hold a clue\", \"hold the truth\", \"have a hold on\", \"hold in store\", \"hold all the cards\", \"hold in high regard\", etc.)",
+            "(transitive) to have; to feel (internally)",
+            "(transitive) to make to feel",
+            "(transitive) to have (a measure or age)",
+            "to have to [with que (+ infinitive)]",
+            "to have to [with que (+ infinitive)] — (in the negative) do not have to",
+            "to have to [with que (+ infinitive)] — (in the negative) must not",
+            "to get (e.g. to get a minute, to get an idea, to get a chance, to get a concussion/bruise/headache, to get in an accident, to get a place, to get a view of, to get a meeting, to get a vision, etc.)",
+            "to keep; to bear (in certain phrases; e.g. to bear in mind, bear a resemblance, keep a journal/diary, keep around something or someone)",
+            "to make (in a few select phrases)",
+            "(reflexive) to be taken (usually has deber for an auxiliary verb when used)"
+          ],
+          "grammar": {
+            "gender": null,
+            "number": null,
+            "tense": null,
+            "mood": "infinitive",
+            "person": null
+          },
+          "lemma": "tener",
+          "partOfSpeech": "verb",
+          "form": "infinitive",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/tener#Spanish"
+        }
+      ]
+    },
+    {
+      "word": "banco",
+      "words": [
+        {
+          "source": "banco",
+          "translation": "bank (financial institution)",
+          "standaloneMeaning": "bank (financial institution)",
+          "meanings": [
+            "bank (financial institution)",
+            "bench",
+            "pew",
+            "school of fish"
+          ],
+          "grammar": {
+            "gender": "masculine",
+            "number": null,
+            "tense": null,
+            "mood": null,
+            "person": null
+          },
+          "lemma": "banco",
+          "partOfSpeech": "noun",
+          "form": "masculine",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/banco#Spanish"
+        },
+        {
+          "source": "banco",
+          "translation": "(transitive, Rioplatense, colloquial, slang in Spain) to support someone or something, to agree (base meaning)",
+          "standaloneMeaning": "(transitive, Rioplatense, colloquial, slang in Spain) to support someone or something, to agree (base meaning)",
+          "meanings": [
+            "(transitive, Rioplatense, colloquial, slang in Spain) to support someone or something, to agree (base meaning)",
+            "(transitive, Argentina, colloquial) to wait for someone (base meaning)",
+            "(transitive, Argentina, colloquial) to support someone (base meaning)",
+            "(transitive, Argentina, colloquial, imperative, with direct object \"la\") to suck it up and take responsibility for something (base meaning)",
+            "(transitive, Uruguay) to pick up the tab, to foot the bill (base meaning)",
+            "(transitive, Argentina) to remain committed to; to stand by someone or something done or said (base meaning)"
+          ],
+          "grammar": {
+            "gender": null,
+            "number": "singular",
+            "tense": "present",
+            "mood": "indicative",
+            "person": "first-person"
+          },
+          "lemma": "bancar",
+          "partOfSpeech": "verb",
+          "form": "singular · present · indicative · first-person",
+          "provenance": "English Wiktionary contributors via Kaikki/Wiktextract; CC-BY-SA-4.0; snapshot b18bc335802aa0ff; https://en.wiktionary.org/wiki/banco#Spanish"
+        }
+      ]
+    }
+  ],
+  "verifiedAt": "2026-10-11T01:31:05.409Z",
+  "liveModelCalls": 0
+}

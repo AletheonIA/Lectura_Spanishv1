@@ -1,0 +1,61 @@
+{
+  "name": "lectura-spanish-reader",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "install:ci": "bash scripts/install-ci.sh",
+    "dev": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vite",
+    "build": "bash scripts/build-verified.sh",
+    "start": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext start",
+    "test": "npm run build && node --experimental-strip-types --test tests/*.test.mjs",
+    "evaluate:translation": "node scripts/evaluate-translation.mjs",
+    "eval:translations": "node scripts/translation-evaluation.mjs",
+    "lint": "bash scripts/sites-env.sh -- eslint . --ignore-pattern dist --ignore-pattern .next",
+    "db:generate": "bash scripts/sites-env.sh -- drizzle-kit generate",
+    "dev:local": "node scripts/local-dev.mjs",
+    "test:local-service": "node scripts/check-local-service.mjs",
+    "build:local": "vite build",
+    "lint:local": "eslint app tests scripts translation-service/src translation-service/tests vite.config.ts",
+    "verify:dictionary": "node scripts/verify-lexical-dataset.mjs",
+    "dictionary:prepare": "node scripts/prepare-spanish-seed.mjs --target 10000 --output data/spanish-expanded-10000",
+    "db:local": "node scripts/local-dev.mjs --migrate-only",
+    "corpus": "node scripts/corpus.mjs",
+    "dictionary:grow": "node scripts/dictionary-growth.mjs",
+    "dictionary:watch": "node scripts/dictionary-growth.mjs --watch",
+    "dictionary:status": "node scripts/dictionary-growth.mjs --status",
+    "dictionary:prioritize": "node scripts/corpus.mjs pending",
+    "dictionary:import": "node scripts/corpus.mjs import",
+    "test:local": "node --experimental-strip-types --test tests/request-budget.test.mjs tests/dictionary-growth.test.mjs tests/local-service-health.test.mjs tests/passage-translation.test.mjs tests/request-validation.test.mjs tests/contextual-word-route.test.mjs tests/contextual-word-selection.test.mjs tests/local-storage.test.mjs tests/reader-persistence.test.mjs tests/selection.test.mjs tests/translation-workflow.test.mjs tests/source-behavior.test.mjs translation-service/tests/*.test.mjs tests/kaikki-converter.test.mjs tests/grammar-guide.test.mjs tests/latest-request.test.mjs tests/pdf-import.test.mjs"
+  },
+  "dependencies": {
+    "drizzle-orm": "0.45.2",
+    "next": "16.2.6",
+    "openai": "^7.8.0",
+    "pdfjs-dist": "^5.4.149",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.37.1",
+    "@tailwindcss/postcss": "4.2.1",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "@vitejs/plugin-rsc": "0.5.26",
+    "drizzle-kit": "0.31.10",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.6",
+    "react-server-dom-webpack": "19.2.6",
+    "tailwindcss": "4.2.1",
+    "typescript": "5.9.3",
+    "vinext": "0.0.50",
+    "vite": "8.0.13",
+    "wrangler": "4.92.0"
+  },
+  "type": "module",
+  "displayName": "Lectura Spanish Reader"
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "name": "obligation construction",
+    "selectedText": "tengo que estudiar",
+    "context": "Mañana tengo que estudiar para el examen.",
+    "expectedContextualTranslation": "I have to study.",
+    "expectedTokens": {
+      "tengo": { "lemma": "tener", "tense": "present", "person": "first" },
+      "estudiar": { "lemma": "estudiar", "partOfSpeech": "verb" }
+    }
+  },
+  {
+    "name": "ambiguous como as comparison",
+    "selectedText": "como",
+    "context": "Corre como el viento.",
+    "expectedContextualTranslation": "like",
+    "expectedTokens": { "como": {} }
+  },
+  {
+    "name": "ambiguous como as verb",
+    "selectedText": "Como",
+    "context": "Como temprano antes de salir.",
+    "expectedContextualTranslation": "I eat",
+    "expectedTokens": { "Como": { "lemma": "comer", "tense": "present", "person": "first" } }
+  },
+  {
+    "name": "ambiguous por context",
+    "selectedText": "por",
+    "context": "Caminamos por el parque.",
+    "expectedContextualTranslation": "through",
+    "expectedTokens": { "por": { "partOfSpeech": "preposition" } }
+  },
+  {
+    "name": "imperfect era",
+    "selectedText": "era",
+    "context": "Cuando era niño, leía mucho.",
+    "expectedContextualTranslation": "When I was a child, I read a lot.",
+    "expectedTokens": { "era": { "lemma": "ser", "tense": "imperfect" } }
+  },
+  {
+    "name": "imperfect pasaba",
+    "selectedText": "pasaba",
+    "context": "Cada verano pasaba los días en casa de mis abuelos.",
+    "expectedContextualTranslation": "I spent",
+    "expectedTokens": { "pasaba": { "lemma": "pasar", "tense": "imperfect" } }
+  },
+  {
+    "name": "multi-word selection",
+    "selectedText": "Todo viaje comienza con una pregunta",
+    "context": "Solo pudimos leer una frase: Todo viaje comienza con una pregunta.",
+    "expectedContextualTranslation": "Every journey begins with a question.",
+    "expectedTokens": {
+      "Todo": { "partOfSpeech": "determiner" },
+      "comienza": { "lemma": "comenzar", "tense": "present" }
+    }
+  },
+  {
+    "name": "incomplete fragment",
+    "selectedText": "por la",
+    "context": "por la",
+    "expectedConfidence": "low",
+    "reviewStatus": "needs-human-review"
+  },
+  { "id": "idiom-tener-que", "name": "tener que obligation", "selectedText": "tener que", "sentenceContext": "Tengo que salir temprano.", "nearbyContext": "Mañana tengo que salir temprano para trabajar.", "learnerLevel": "beginner", "expectedContextualTranslation": "have to", "expectedIdiom": true, "expectedTokens": { "tener": { "lemma": "tener" } }, "reviewStatus": "needs-human-review" },
+  { "id": "idiom-echar-de-menos", "name": "echar de menos idiom", "selectedText": "echar de menos", "sentenceContext": "Echo de menos a mi familia.", "nearbyContext": "Desde que me mudé, echo de menos a mi familia.", "learnerLevel": "intermediate", "expectedContextualTranslation": "miss", "expectedIdiom": true, "reviewStatus": "needs-human-review" },
+  { "id": "idiom-acabar-de", "name": "acabar de recent past", "selectedText": "acabar de", "sentenceContext": "Acabo de llegar.", "nearbyContext": "No puedo hablar; acabo de llegar a casa.", "learnerLevel": "intermediate", "expectedContextualTranslation": "just", "expectedIdiom": true, "reviewStatus": "needs-human-review" },
+  { "id": "preterite", "name": "preterite completed action", "selectedText": "llegó", "sentenceContext": "Ayer llegó el tren.", "nearbyContext": "Ayer llegó el tren después de una larga espera.", "learnerLevel": "beginner", "expectedContextualTranslation": "arrived", "expectedTokens": { "llegó": { "tense": "preterite" } }, "reviewStatus": "needs-human-review" },
+  { "id": "future", "name": "future prediction", "selectedText": "viajaré", "sentenceContext": "El próximo año viajaré a España.", "nearbyContext": "Si ahorro suficiente, el próximo año viajaré a España.", "learnerLevel": "beginner", "expectedContextualTranslation": "will travel", "expectedTokens": { "viajaré": { "tense": "future" } }, "reviewStatus": "needs-human-review" },
+  { "id": "gender-number", "name": "gender and number", "selectedText": "las casas blancas", "sentenceContext": "Las casas blancas están cerca.", "nearbyContext": "En ese pueblo, las casas blancas están cerca del mar.", "learnerLevel": "beginner", "expectedContextualTranslation": "white houses", "expectedTokens": { "casas": { "partOfSpeech": "noun" }, "blancas": { "partOfSpeech": "adjective" } }, "reviewStatus": "needs-human-review" },
+  { "id": "pronoun-se", "name": "reflexive se", "selectedText": "se", "sentenceContext": "Se levantó temprano.", "nearbyContext": "Se levantó temprano porque tenía un vuelo.", "learnerLevel": "intermediate", "expectedContextualTranslation": "himself", "expectedAmbiguity": true, "reviewStatus": "needs-human-review" },
+  { "id": "complete-sentence", "name": "complete intermediate sentence", "selectedText": "Aunque llovía, salimos a caminar", "sentenceContext": "Aunque llovía, salimos a caminar por el parque.", "nearbyContext": "Aunque llovía toda la tarde, salimos a caminar por el parque con nuestros amigos.", "learnerLevel": "intermediate", "expectedContextualTranslation": "Although it was raining, we went out for a walk", "reviewStatus": "needs-human-review" }
+]

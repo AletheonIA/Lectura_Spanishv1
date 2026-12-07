@@ -1,0 +1,7502 @@
+[
+  {
+    "form": "de",
+    "rank": 1,
+    "count": 12218247
+  },
+  {
+    "form": "que",
+    "rank": 2,
+    "count": 12131641
+  },
+  {
+    "form": "no",
+    "rank": 3,
+    "count": 10444550
+  },
+  {
+    "form": "a",
+    "rank": 4,
+    "count": 8037570
+  },
+  {
+    "form": "la",
+    "rank": 5,
+    "count": 7711865
+  },
+  {
+    "form": "el",
+    "rank": 6,
+    "count": 6389567
+  },
+  {
+    "form": "y",
+    "rank": 7,
+    "count": 6003821
+  },
+  {
+    "form": "es",
+    "rank": 8,
+    "count": 5897102
+  },
+  {
+    "form": "en",
+    "rank": 9,
+    "count": 5770082
+  },
+  {
+    "form": "lo",
+    "rank": 10,
+    "count": 5088161
+  },
+  {
+    "form": "un",
+    "rank": 11,
+    "count": 4759154
+  },
+  {
+    "form": "por",
+    "rank": 12,
+    "count": 3748676
+  },
+  {
+    "form": "qué",
+    "rank": 13,
+    "count": 3490218
+  },
+  {
+    "form": "me",
+    "rank": 14,
+    "count": 3312141
+  },
+  {
+    "form": "una",
+    "rank": 15,
+    "count": 3255762
+  },
+  {
+    "form": "los",
+    "rank": 16,
+    "count": 2604500
+  },
+  {
+    "form": "se",
+    "rank": 17,
+    "count": 2578296
+  },
+  {
+    "form": "te",
+    "rank": 18,
+    "count": 2560812
+  },
+  {
+    "form": "con",
+    "rank": 19,
+    "count": 2558479
+  },
+  {
+    "form": "para",
+    "rank": 20,
+    "count": 2388336
+  },
+  {
+    "form": "está",
+    "rank": 21,
+    "count": 2043418
+  },
+  {
+    "form": "mi",
+    "rank": 22,
+    "count": 2039945
+  },
+  {
+    "form": "si",
+    "rank": 23,
+    "count": 1993102
+  },
+  {
+    "form": "pero",
+    "rank": 24,
+    "count": 1986438
+  },
+  {
+    "form": "sí",
+    "rank": 25,
+    "count": 1947538
+  },
+  {
+    "form": "bien",
+    "rank": 26,
+    "count": 1722794
+  },
+  {
+    "form": "eso",
+    "rank": 27,
+    "count": 1706115
+  },
+  {
+    "form": "su",
+    "rank": 28,
+    "count": 1699637
+  },
+  {
+    "form": "las",
+    "rank": 29,
+    "count": 1696744
+  },
+  {
+    "form": "yo",
+    "rank": 30,
+    "count": 1623675
+  },
+  {
+    "form": "como",
+    "rank": 32,
+    "count": 1383708
+  },
+  {
+    "form": "tu",
+    "rank": 33,
+    "count": 1379940
+  },
+  {
+    "form": "aquí",
+    "rank": 34,
+    "count": 1363977
+  },
+  {
+    "form": "más",
+    "rank": 36,
+    "count": 1262973
+  },
+  {
+    "form": "le",
+    "rank": 37,
+    "count": 1214398
+  },
+  {
+    "form": "esto",
+    "rank": 38,
+    "count": 1092144
+  },
+  {
+    "form": "todo",
+    "rank": 39,
+    "count": 1090900
+  },
+  {
+    "form": "ya",
+    "rank": 40,
+    "count": 930618
+  },
+  {
+    "form": "estoy",
+    "rank": 41,
+    "count": 922760
+  },
+  {
+    "form": "muy",
+    "rank": 42,
+    "count": 914390
+  },
+  {
+    "form": "ahora",
+    "rank": 43,
+    "count": 913738
+  },
+  {
+    "form": "esta",
+    "rank": 44,
+    "count": 897814
+  },
+  {
+    "form": "ha",
+    "rank": 45,
+    "count": 891410
+  },
+  {
+    "form": "vamos",
+    "rank": 46,
+    "count": 885443
+  },
+  {
+    "form": "algo",
+    "rank": 47,
+    "count": 879387
+  },
+  {
+    "form": "así",
+    "rank": 48,
+    "count": 875928
+  },
+  {
+    "form": "bueno",
+    "rank": 49,
+    "count": 854041
+  },
+  {
+    "form": "hay",
+    "rank": 50,
+    "count": 853989
+  },
+  {
+    "form": "tengo",
+    "rank": 51,
+    "count": 807270
+  },
+  {
+    "form": "él",
+    "rank": 52,
+    "count": 789183
+  },
+  {
+    "form": "cuando",
+    "rank": 53,
+    "count": 789081
+  },
+  {
+    "form": "estás",
+    "rank": 54,
+    "count": 768530
+  },
+  {
+    "form": "sé",
+    "rank": 55,
+    "count": 761934
+  },
+  {
+    "form": "tú",
+    "rank": 56,
+    "count": 760143
+  },
+  {
+    "form": "nada",
+    "rank": 57,
+    "count": 728452
+  },
+  {
+    "form": "nos",
+    "rank": 58,
+    "count": 727968
+  },
+  {
+    "form": "este",
+    "rank": 59,
+    "count": 720527
+  },
+  {
+    "form": "cómo",
+    "rank": 60,
+    "count": 718768
+  },
+  {
+    "form": "o",
+    "rank": 61,
+    "count": 711685
+  },
+  {
+    "form": "he",
+    "rank": 62,
+    "count": 689735
+  },
+  {
+    "form": "ser",
+    "rank": 63,
+    "count": 688341
+  },
+  {
+    "form": "puedo",
+    "rank": 64,
+    "count": 681905
+  },
+  {
+    "form": "tiene",
+    "rank": 65,
+    "count": 681808
+  },
+  {
+    "form": "quiero",
+    "rank": 66,
+    "count": 680123
+  },
+  {
+    "form": "ella",
+    "rank": 67,
+    "count": 677551
+  },
+  {
+    "form": "hacer",
+    "rank": 68,
+    "count": 667267
+  },
+  {
+    "form": "fue",
+    "rank": 69,
+    "count": 661581
+  },
+  {
+    "form": "gracias",
+    "rank": 70,
+    "count": 658828
+  },
+  {
+    "form": "era",
+    "rank": 71,
+    "count": 649417
+  },
+  {
+    "form": "vez",
+    "rank": 72,
+    "count": 648211
+  },
+  {
+    "form": "soy",
+    "rank": 74,
+    "count": 631736
+  },
+  {
+    "form": "todos",
+    "rank": 75,
+    "count": 577259
+  },
+  {
+    "form": "porque",
+    "rank": 76,
+    "count": 573387
+  },
+  {
+    "form": "son",
+    "rank": 77,
+    "count": 568019
+  },
+  {
+    "form": "tienes",
+    "rank": 78,
+    "count": 565846
+  },
+  {
+    "form": "creo",
+    "rank": 79,
+    "count": 550478
+  },
+  {
+    "form": "sabes",
+    "rank": 80,
+    "count": 541320
+  },
+  {
+    "form": "estaba",
+    "rank": 81,
+    "count": 540460
+  },
+  {
+    "form": "voy",
+    "rank": 82,
+    "count": 534689
+  },
+  {
+    "form": "eres",
+    "rank": 83,
+    "count": 532470
+  },
+  {
+    "form": "puede",
+    "rank": 84,
+    "count": 530087
+  },
+  {
+    "form": "ese",
+    "rank": 85,
+    "count": 523692
+  },
+  {
+    "form": "usted",
+    "rank": 86,
+    "count": 518294
+  },
+  {
+    "form": "entonces",
+    "rank": 87,
+    "count": 515823
+  },
+  {
+    "form": "hola",
+    "rank": 88,
+    "count": 507799
+  },
+  {
+    "form": "casa",
+    "rank": 89,
+    "count": 496977
+  },
+  {
+    "form": "verdad",
+    "rank": 90,
+    "count": 491151
+  },
+  {
+    "form": "tan",
+    "rank": 91,
+    "count": 486423
+  },
+  {
+    "form": "solo",
+    "rank": 92,
+    "count": 479808
+  },
+  {
+    "form": "sus",
+    "rank": 93,
+    "count": 478646
+  },
+  {
+    "form": "quién",
+    "rank": 94,
+    "count": 475137
+  },
+  {
+    "form": "dos",
+    "rank": 95,
+    "count": 471218
+  },
+  {
+    "form": "nunca",
+    "rank": 96,
+    "count": 469608
+  },
+  {
+    "form": "tiempo",
+    "rank": 97,
+    "count": 467222
+  },
+  {
+    "form": "esa",
+    "rank": 98,
+    "count": 463501
+  },
+  {
+    "form": "oh",
+    "rank": 99,
+    "count": 455617
+  },
+  {
+    "form": "dónde",
+    "rank": 100,
+    "count": 452438
+  },
+  {
+    "form": "va",
+    "rank": 101,
+    "count": 447137
+  },
+  {
+    "form": "favor",
+    "rank": 102,
+    "count": 444217
+  },
+  {
+    "form": "quieres",
+    "rank": 103,
+    "count": 436535
+  },
+  {
+    "form": "señor",
+    "rank": 104,
+    "count": 432182
+  },
+  {
+    "form": "siento",
+    "rank": 105,
+    "count": 431933
+  },
+  {
+    "form": "mucho",
+    "rank": 106,
+    "count": 431776
+  },
+  {
+    "form": "mí",
+    "rank": 107,
+    "count": 428284
+  },
+  {
+    "form": "mejor",
+    "rank": 108,
+    "count": 423169
+  },
+  {
+    "form": "hace",
+    "rank": 109,
+    "count": 419857
+  },
+  {
+    "form": "decir",
+    "rank": 110,
+    "count": 416908
+  },
+  {
+    "form": "has",
+    "rank": 111,
+    "count": 412724
+  },
+  {
+    "form": "también",
+    "rank": 112,
+    "count": 408335
+  },
+  {
+    "form": "sobre",
+    "rank": 113,
+    "count": 407448
+  },
+  {
+    "form": "dios",
+    "rank": 114,
+    "count": 406465
+  },
+  {
+    "form": "sin",
+    "rank": 115,
+    "count": 398566
+  },
+  {
+    "form": "tenemos",
+    "rank": 116,
+    "count": 398299
+  },
+  {
+    "form": "están",
+    "rank": 117,
+    "count": 397175
+  },
+  {
+    "form": "ti",
+    "rank": 118,
+    "count": 394845
+  },
+  {
+    "form": "puedes",
+    "rank": 119,
+    "count": 391776
+  },
+  {
+    "form": "hombre",
+    "rank": 120,
+    "count": 391458
+  },
+  {
+    "form": "ver",
+    "rank": 121,
+    "count": 388511
+  },
+  {
+    "form": "vida",
+    "rank": 122,
+    "count": 384358
+  },
+  {
+    "form": "alguien",
+    "rank": 123,
+    "count": 379064
+  },
+  {
+    "form": "siempre",
+    "rank": 124,
+    "count": 359032
+  },
+  {
+    "form": "hasta",
+    "rank": 125,
+    "count": 358369
+  },
+  {
+    "form": "cosas",
+    "rank": 126,
+    "count": 356834
+  },
+  {
+    "form": "ahí",
+    "rank": 127,
+    "count": 355592
+  },
+  {
+    "form": "años",
+    "rank": 128,
+    "count": 347625
+  },
+  {
+    "form": "ir",
+    "rank": 129,
+    "count": 345750
+  },
+  {
+    "form": "antes",
+    "rank": 130,
+    "count": 341676
+  },
+  {
+    "form": "estar",
+    "rank": 131,
+    "count": 338633
+  },
+  {
+    "form": "ni",
+    "rank": 132,
+    "count": 336697
+  },
+  {
+    "form": "poco",
+    "rank": 133,
+    "count": 336411
+  },
+  {
+    "form": "noche",
+    "rank": 134,
+    "count": 334738
+  },
+  {
+    "form": "uno",
+    "rank": 135,
+    "count": 333623
+  },
+  {
+    "form": "día",
+    "rank": 136,
+    "count": 333519
+  },
+  {
+    "form": "hecho",
+    "rank": 137,
+    "count": 328767
+  },
+  {
+    "form": "mis",
+    "rank": 138,
+    "count": 327234
+  },
+  {
+    "form": "estamos",
+    "rank": 139,
+    "count": 316466
+  },
+  {
+    "form": "otra",
+    "rank": 140,
+    "count": 311641
+  },
+  {
+    "form": "acuerdo",
+    "rank": 141,
+    "count": 309250
+  },
+  {
+    "form": "trabajo",
+    "rank": 142,
+    "count": 307970
+  },
+  {
+    "form": "nosotros",
+    "rank": 143,
+    "count": 303392
+  },
+  {
+    "form": "parece",
+    "rank": 144,
+    "count": 300465
+  },
+  {
+    "form": "gente",
+    "rank": 145,
+    "count": 299795
+  },
+  {
+    "form": "mira",
+    "rank": 146,
+    "count": 296953
+  },
+  {
+    "form": "padre",
+    "rank": 147,
+    "count": 295400
+  },
+  {
+    "form": "sea",
+    "rank": 148,
+    "count": 294921
+  },
+  {
+    "form": "mismo",
+    "rank": 149,
+    "count": 293441
+  },
+  {
+    "form": "dijo",
+    "rank": 150,
+    "count": 290306
+  },
+  {
+    "form": "nadie",
+    "rank": 151,
+    "count": 286991
+  },
+  {
+    "form": "quiere",
+    "rank": 152,
+    "count": 282130
+  },
+  {
+    "form": "podría",
+    "rank": 153,
+    "count": 279131
+  },
+  {
+    "form": "ellos",
+    "rank": 154,
+    "count": 276420
+  },
+  {
+    "form": "hablar",
+    "rank": 155,
+    "count": 276124
+  },
+  {
+    "form": "vas",
+    "rank": 156,
+    "count": 274328
+  },
+  {
+    "form": "tal",
+    "rank": 157,
+    "count": 268387
+  },
+  {
+    "form": "fuera",
+    "rank": 158,
+    "count": 263924
+  },
+  {
+    "form": "después",
+    "rank": 159,
+    "count": 263607
+  },
+  {
+    "form": "pasa",
+    "rank": 160,
+    "count": 262346
+  },
+  {
+    "form": "desde",
+    "rank": 161,
+    "count": 257268
+  },
+  {
+    "form": "han",
+    "rank": 162,
+    "count": 256400
+  },
+  {
+    "form": "dinero",
+    "rank": 163,
+    "count": 255002
+  },
+  {
+    "form": "mundo",
+    "rank": 164,
+    "count": 251008
+  },
+  {
+    "form": "les",
+    "rank": 165,
+    "count": 249063
+  },
+  {
+    "form": "claro",
+    "rank": 166,
+    "count": 248501
+  },
+  {
+    "form": "tener",
+    "rank": 167,
+    "count": 246529
+  },
+  {
+    "form": "estado",
+    "rank": 168,
+    "count": 246374
+  },
+  {
+    "form": "otro",
+    "rank": 169,
+    "count": 246302
+  },
+  {
+    "form": "momento",
+    "rank": 170,
+    "count": 245793
+  },
+  {
+    "form": "había",
+    "rank": 171,
+    "count": 245181
+  },
+  {
+    "form": "mañana",
+    "rank": 172,
+    "count": 240468
+  },
+  {
+    "form": "tenía",
+    "rank": 173,
+    "count": 239159
+  },
+  {
+    "form": "donde",
+    "rank": 174,
+    "count": 239143
+  },
+  {
+    "form": "madre",
+    "rank": 175,
+    "count": 236886
+  },
+  {
+    "form": "haciendo",
+    "rank": 176,
+    "count": 235892
+  },
+  {
+    "form": "lugar",
+    "rank": 177,
+    "count": 235143
+  },
+  {
+    "form": "seguro",
+    "rank": 178,
+    "count": 234759
+  },
+  {
+    "form": "vale",
+    "rank": 179,
+    "count": 233106
+  },
+  {
+    "form": "sabe",
+    "rank": 180,
+    "count": 231414
+  },
+  {
+    "form": "tus",
+    "rank": 181,
+    "count": 230812
+  },
+  {
+    "form": "espera",
+    "rank": 182,
+    "count": 228562
+  },
+  {
+    "form": "nuevo",
+    "rank": 183,
+    "count": 227484
+  },
+  {
+    "form": "podemos",
+    "rank": 184,
+    "count": 227100
+  },
+  {
+    "form": "cosa",
+    "rank": 185,
+    "count": 226826
+  },
+  {
+    "form": "sido",
+    "rank": 186,
+    "count": 226564
+  },
+  {
+    "form": "hijo",
+    "rank": 187,
+    "count": 225292
+  },
+  {
+    "form": "allí",
+    "rank": 188,
+    "count": 225108
+  },
+  {
+    "form": "tipo",
+    "rank": 189,
+    "count": 224968
+  },
+  {
+    "form": "menos",
+    "rank": 190,
+    "count": 223231
+  },
+  {
+    "form": "amigo",
+    "rank": 191,
+    "count": 219547
+  },
+  {
+    "form": "gran",
+    "rank": 192,
+    "count": 218718
+  },
+  {
+    "form": "nuestro",
+    "rank": 193,
+    "count": 214041
+  },
+  {
+    "form": "mujer",
+    "rank": 194,
+    "count": 212158
+  },
+  {
+    "form": "luego",
+    "rank": 195,
+    "count": 206484
+  },
+  {
+    "form": "mamá",
+    "rank": 196,
+    "count": 205994
+  },
+  {
+    "form": "días",
+    "rank": 197,
+    "count": 204282
+  },
+  {
+    "form": "papá",
+    "rank": 198,
+    "count": 204162
+  },
+  {
+    "form": "dice",
+    "rank": 199,
+    "count": 203287
+  },
+  {
+    "form": "tres",
+    "rank": 200,
+    "count": 202568
+  },
+  {
+    "form": "hoy",
+    "rank": 201,
+    "count": 202178
+  },
+  {
+    "form": "buena",
+    "rank": 202,
+    "count": 201802
+  },
+  {
+    "form": "necesito",
+    "rank": 203,
+    "count": 199814
+  },
+  {
+    "form": "dije",
+    "rank": 204,
+    "count": 199403
+  },
+  {
+    "form": "gusta",
+    "rank": 205,
+    "count": 198088
+  },
+  {
+    "form": "haber",
+    "rank": 206,
+    "count": 194248
+  },
+  {
+    "form": "quería",
+    "rank": 207,
+    "count": 194167
+  },
+  {
+    "form": "parte",
+    "rank": 208,
+    "count": 192909
+  },
+  {
+    "form": "será",
+    "rank": 209,
+    "count": 192900
+  },
+  {
+    "form": "todas",
+    "rank": 210,
+    "count": 192442
+  },
+  {
+    "form": "crees",
+    "rank": 211,
+    "count": 191071
+  },
+  {
+    "form": "buen",
+    "rank": 212,
+    "count": 190775
+  },
+  {
+    "form": "conmigo",
+    "rank": 213,
+    "count": 190258
+  },
+  {
+    "form": "nombre",
+    "rank": 214,
+    "count": 189273
+  },
+  {
+    "form": "estas",
+    "rank": 215,
+    "count": 187631
+  },
+  {
+    "form": "oye",
+    "rank": 216,
+    "count": 187025
+  },
+  {
+    "form": "nuestra",
+    "rank": 217,
+    "count": 186713
+  },
+  {
+    "form": "realmente",
+    "rank": 218,
+    "count": 185661
+  },
+  {
+    "form": "mal",
+    "rank": 219,
+    "count": 185501
+  },
+  {
+    "form": "debe",
+    "rank": 220,
+    "count": 184408
+  },
+  {
+    "form": "aún",
+    "rank": 221,
+    "count": 182484
+  },
+  {
+    "form": "mierda",
+    "rank": 222,
+    "count": 181554
+  },
+  {
+    "form": "mío",
+    "rank": 223,
+    "count": 179313
+  },
+  {
+    "form": "toda",
+    "rank": 224,
+    "count": 179268
+  },
+  {
+    "form": "cada",
+    "rank": 225,
+    "count": 177861
+  },
+  {
+    "form": "hacerlo",
+    "rank": 226,
+    "count": 176669
+  },
+  {
+    "form": "visto",
+    "rank": 227,
+    "count": 174842
+  },
+  {
+    "form": "importa",
+    "rank": 228,
+    "count": 171556
+  },
+  {
+    "form": "contigo",
+    "rank": 229,
+    "count": 171496
+  },
+  {
+    "form": "tienen",
+    "rank": 230,
+    "count": 169378
+  },
+  {
+    "form": "alguna",
+    "rank": 231,
+    "count": 169312
+  },
+  {
+    "form": "razón",
+    "rank": 232,
+    "count": 167338
+  },
+  {
+    "form": "hemos",
+    "rank": 233,
+    "count": 166965
+  },
+  {
+    "form": "tanto",
+    "rank": 234,
+    "count": 166428
+  },
+  {
+    "form": "veces",
+    "rank": 235,
+    "count": 166316
+  },
+  {
+    "form": "saber",
+    "rank": 236,
+    "count": 166068
+  },
+  {
+    "form": "hizo",
+    "rank": 237,
+    "count": 165480
+  },
+  {
+    "form": "ven",
+    "rank": 238,
+    "count": 164362
+  },
+  {
+    "form": "serio",
+    "rank": 239,
+    "count": 164186
+  },
+  {
+    "form": "idea",
+    "rank": 240,
+    "count": 163957
+  },
+  {
+    "form": "tarde",
+    "rank": 241,
+    "count": 163364
+  },
+  {
+    "form": "problema",
+    "rank": 242,
+    "count": 161583
+  },
+  {
+    "form": "quien",
+    "rank": 243,
+    "count": 161428
+  },
+  {
+    "form": "hora",
+    "rank": 244,
+    "count": 161120
+  },
+  {
+    "form": "eh",
+    "rank": 245,
+    "count": 160000
+  },
+  {
+    "form": "cierto",
+    "rank": 246,
+    "count": 159709
+  },
+  {
+    "form": "amor",
+    "rank": 247,
+    "count": 156019
+  },
+  {
+    "form": "dicho",
+    "rank": 248,
+    "count": 155990
+  },
+  {
+    "form": "demasiado",
+    "rank": 249,
+    "count": 154876
+  },
+  {
+    "form": "entre",
+    "rank": 250,
+    "count": 153486
+  },
+  {
+    "form": "ve",
+    "rank": 251,
+    "count": 151940
+  },
+  {
+    "form": "pasado",
+    "rank": 252,
+    "count": 149286
+  },
+  {
+    "form": "estos",
+    "rank": 253,
+    "count": 149132
+  },
+  {
+    "form": "chica",
+    "rank": 254,
+    "count": 148925
+  },
+  {
+    "form": "policía",
+    "rank": 255,
+    "count": 147953
+  },
+  {
+    "form": "familia",
+    "rank": 256,
+    "count": 147936
+  },
+  {
+    "form": "debería",
+    "rank": 257,
+    "count": 146650
+  },
+  {
+    "form": "ustedes",
+    "rank": 258,
+    "count": 146566
+  },
+  {
+    "form": "esos",
+    "rank": 259,
+    "count": 145489
+  },
+  {
+    "form": "chicos",
+    "rank": 260,
+    "count": 143885
+  },
+  {
+    "form": "cuenta",
+    "rank": 261,
+    "count": 142382
+  },
+  {
+    "form": "todavía",
+    "rank": 262,
+    "count": 140159
+  },
+  {
+    "form": "algún",
+    "rank": 263,
+    "count": 139963
+  },
+  {
+    "form": "haces",
+    "rank": 264,
+    "count": 139262
+  },
+  {
+    "form": "salir",
+    "rank": 265,
+    "count": 139222
+  },
+  {
+    "form": "unos",
+    "rank": 266,
+    "count": 137933
+  },
+  {
+    "form": "amigos",
+    "rank": 267,
+    "count": 136633
+  },
+  {
+    "form": "veo",
+    "rank": 268,
+    "count": 136265
+  },
+  {
+    "form": "vaya",
+    "rank": 269,
+    "count": 136261
+  },
+  {
+    "form": "pensé",
+    "rank": 270,
+    "count": 134334
+  },
+  {
+    "form": "hermano",
+    "rank": 271,
+    "count": 134325
+  },
+  {
+    "form": "cabeza",
+    "rank": 272,
+    "count": 132526
+  },
+  {
+    "form": "sabía",
+    "rank": 273,
+    "count": 131745
+  },
+  {
+    "form": "cariño",
+    "rank": 274,
+    "count": 131249
+  },
+  {
+    "form": "hombres",
+    "rank": 275,
+    "count": 129775
+  },
+  {
+    "form": "buenas",
+    "rank": 276,
+    "count": 129006
+  },
+  {
+    "form": "van",
+    "rank": 277,
+    "count": 128365
+  },
+  {
+    "form": "cualquier",
+    "rank": 278,
+    "count": 128268
+  },
+  {
+    "form": "forma",
+    "rank": 279,
+    "count": 128178
+  },
+  {
+    "form": "ah",
+    "rank": 280,
+    "count": 128132
+  },
+  {
+    "form": "digo",
+    "rank": 281,
+    "count": 127782
+  },
+  {
+    "form": "somos",
+    "rank": 282,
+    "count": 127163
+  },
+  {
+    "form": "debo",
+    "rank": 283,
+    "count": 126655
+  },
+  {
+    "form": "mientras",
+    "rank": 284,
+    "count": 126615
+  },
+  {
+    "form": "chico",
+    "rank": 285,
+    "count": 125928
+  },
+  {
+    "form": "lado",
+    "rank": 286,
+    "count": 125922
+  },
+  {
+    "form": "pueden",
+    "rank": 287,
+    "count": 124700
+  },
+  {
+    "form": "caso",
+    "rank": 288,
+    "count": 124500
+  },
+  {
+    "form": "sería",
+    "rank": 289,
+    "count": 124458
+  },
+  {
+    "form": "primera",
+    "rank": 290,
+    "count": 122393
+  },
+  {
+    "form": "pasó",
+    "rank": 291,
+    "count": 122109
+  },
+  {
+    "form": "hice",
+    "rank": 292,
+    "count": 121872
+  },
+  {
+    "form": "quizá",
+    "rank": 293,
+    "count": 121291
+  },
+  {
+    "form": "genial",
+    "rank": 294,
+    "count": 121224
+  },
+  {
+    "form": "adiós",
+    "rank": 295,
+    "count": 120840
+  },
+  {
+    "form": "supuesto",
+    "rank": 296,
+    "count": 120288
+  },
+  {
+    "form": "muchas",
+    "rank": 297,
+    "count": 119653
+  },
+  {
+    "form": "esas",
+    "rank": 298,
+    "count": 119125
+  },
+  {
+    "form": "personas",
+    "rank": 299,
+    "count": 118664
+  },
+  {
+    "form": "durante",
+    "rank": 300,
+    "count": 118591
+  },
+  {
+    "form": "volver",
+    "rank": 301,
+    "count": 118159
+  },
+  {
+    "form": "camino",
+    "rank": 302,
+    "count": 118005
+  },
+  {
+    "form": "contra",
+    "rank": 303,
+    "count": 117870
+  },
+  {
+    "form": "señora",
+    "rank": 304,
+    "count": 117771
+  },
+  {
+    "form": "hablando",
+    "rank": 305,
+    "count": 117474
+  },
+  {
+    "form": "muerto",
+    "rank": 306,
+    "count": 117149
+  },
+  {
+    "form": "pues",
+    "rank": 307,
+    "count": 115423
+  },
+  {
+    "form": "rápido",
+    "rank": 308,
+    "count": 114932
+  },
+  {
+    "form": "historia",
+    "rank": 309,
+    "count": 114893
+  },
+  {
+    "form": "cuál",
+    "rank": 310,
+    "count": 114676
+  },
+  {
+    "form": "manera",
+    "rank": 311,
+    "count": 114639
+  },
+  {
+    "form": "supongo",
+    "rank": 312,
+    "count": 114114
+  },
+  {
+    "form": "nueva",
+    "rank": 313,
+    "count": 114030
+  },
+  {
+    "form": "ayuda",
+    "rank": 314,
+    "count": 113932
+  },
+  {
+    "form": "iba",
+    "rank": 315,
+    "count": 113715
+  },
+  {
+    "form": "dentro",
+    "rank": 316,
+    "count": 113610
+  },
+  {
+    "form": "casi",
+    "rank": 317,
+    "count": 112894
+  },
+  {
+    "form": "ves",
+    "rank": 318,
+    "count": 112885
+  },
+  {
+    "form": "persona",
+    "rank": 319,
+    "count": 112745
+  },
+  {
+    "form": "quizás",
+    "rank": 320,
+    "count": 112248
+  },
+  {
+    "form": "entiendo",
+    "rank": 321,
+    "count": 111793
+  },
+  {
+    "form": "puerta",
+    "rank": 322,
+    "count": 111481
+  },
+  {
+    "form": "hacia",
+    "rank": 323,
+    "count": 110847
+  },
+  {
+    "form": "semana",
+    "rank": 324,
+    "count": 110692
+  },
+  {
+    "form": "primero",
+    "rank": 325,
+    "count": 110683
+  },
+  {
+    "form": "pasar",
+    "rank": 326,
+    "count": 110457
+  },
+  {
+    "form": "espero",
+    "rank": 327,
+    "count": 110360
+  },
+  {
+    "form": "niños",
+    "rank": 328,
+    "count": 109893
+  },
+  {
+    "form": "significa",
+    "rank": 329,
+    "count": 109777
+  },
+  {
+    "form": "año",
+    "rank": 330,
+    "count": 109757
+  },
+  {
+    "form": "tío",
+    "rank": 331,
+    "count": 108616
+  },
+  {
+    "form": "suerte",
+    "rank": 332,
+    "count": 108537
+  },
+  {
+    "form": "juntos",
+    "rank": 333,
+    "count": 108529
+  },
+  {
+    "form": "hey",
+    "rank": 334,
+    "count": 108371
+  },
+  {
+    "form": "ciudad",
+    "rank": 335,
+    "count": 107927
+  },
+  {
+    "form": "pronto",
+    "rank": 336,
+    "count": 107483
+  },
+  {
+    "form": "feliz",
+    "rank": 337,
+    "count": 106368
+  },
+  {
+    "form": "siquiera",
+    "rank": 338,
+    "count": 106206
+  },
+  {
+    "form": "minutos",
+    "rank": 339,
+    "count": 105998
+  },
+  {
+    "form": "gustaría",
+    "rank": 340,
+    "count": 105076
+  },
+  {
+    "form": "venir",
+    "rank": 341,
+    "count": 104375
+  },
+  {
+    "form": "cuánto",
+    "rank": 342,
+    "count": 103498
+  },
+  {
+    "form": "muerte",
+    "rank": 343,
+    "count": 103370
+  },
+  {
+    "form": "realidad",
+    "rank": 344,
+    "count": 103106
+  },
+  {
+    "form": "hija",
+    "rank": 345,
+    "count": 102721
+  },
+  {
+    "form": "dejar",
+    "rank": 346,
+    "count": 101828
+  },
+  {
+    "form": "problemas",
+    "rank": 347,
+    "count": 101769
+  },
+  {
+    "form": "vi",
+    "rank": 348,
+    "count": 101640
+  },
+  {
+    "form": "corazón",
+    "rank": 349,
+    "count": 101594
+  },
+  {
+    "form": "deja",
+    "rank": 350,
+    "count": 101326
+  },
+  {
+    "form": "dijiste",
+    "rank": 351,
+    "count": 100115
+  },
+  {
+    "form": "importante",
+    "rank": 352,
+    "count": 100069
+  },
+  {
+    "form": "miedo",
+    "rank": 353,
+    "count": 100039
+  },
+  {
+    "form": "jefe",
+    "rank": 354,
+    "count": 99879
+  },
+  {
+    "form": "os",
+    "rank": 355,
+    "count": 99834
+  },
+  {
+    "form": "agua",
+    "rank": 356,
+    "count": 99571
+  },
+  {
+    "form": "horas",
+    "rank": 357,
+    "count": 99275
+  },
+  {
+    "form": "justo",
+    "rank": 358,
+    "count": 99224
+  },
+  {
+    "form": "haré",
+    "rank": 359,
+    "count": 98923
+  },
+  {
+    "form": "da",
+    "rank": 360,
+    "count": 98836
+  },
+  {
+    "form": "esposa",
+    "rank": 361,
+    "count": 98515
+  },
+  {
+    "form": "buenos",
+    "rank": 362,
+    "count": 97713
+  },
+  {
+    "form": "manos",
+    "rank": 363,
+    "count": 97386
+  },
+  {
+    "form": "debes",
+    "rank": 364,
+    "count": 96697
+  },
+  {
+    "form": "ojos",
+    "rank": 365,
+    "count": 96685
+  },
+  {
+    "form": "nuestros",
+    "rank": 366,
+    "count": 96571
+  },
+  {
+    "form": "viene",
+    "rank": 367,
+    "count": 96313
+  },
+  {
+    "form": "mano",
+    "rank": 368,
+    "count": 95866
+  },
+  {
+    "form": "adelante",
+    "rank": 369,
+    "count": 95825
+  },
+  {
+    "form": "poder",
+    "rank": 370,
+    "count": 95665
+  },
+  {
+    "form": "otros",
+    "rank": 371,
+    "count": 95558
+  },
+  {
+    "form": "cinco",
+    "rank": 372,
+    "count": 95155
+  },
+  {
+    "form": "viejo",
+    "rank": 373,
+    "count": 95118
+  },
+  {
+    "form": "bajo",
+    "rank": 374,
+    "count": 94932
+  },
+  {
+    "form": "encontrar",
+    "rank": 375,
+    "count": 94880
+  },
+  {
+    "form": "niño",
+    "rank": 376,
+    "count": 94802
+  },
+  {
+    "form": "cara",
+    "rank": 377,
+    "count": 94517
+  },
+  {
+    "form": "ninguna",
+    "rank": 378,
+    "count": 94372
+  },
+  {
+    "form": "cuidado",
+    "rank": 379,
+    "count": 94306
+  },
+  {
+    "form": "cerca",
+    "rank": 380,
+    "count": 94055
+  },
+  {
+    "form": "noches",
+    "rank": 381,
+    "count": 93999
+  },
+  {
+    "form": "venga",
+    "rank": 382,
+    "count": 93717
+  },
+  {
+    "form": "mas",
+    "rank": 383,
+    "count": 93524
+  },
+  {
+    "form": "déjame",
+    "rank": 384,
+    "count": 93018
+  },
+  {
+    "form": "bastante",
+    "rank": 385,
+    "count": 92410
+  },
+  {
+    "form": "escucha",
+    "rank": 387,
+    "count": 91566
+  },
+  {
+    "form": "único",
+    "rank": 388,
+    "count": 91224
+  },
+  {
+    "form": "tomar",
+    "rank": 389,
+    "count": 91152
+  },
+  {
+    "form": "ningún",
+    "rank": 390,
+    "count": 91138
+  },
+  {
+    "form": "misma",
+    "rank": 391,
+    "count": 90913
+  },
+  {
+    "form": "suficiente",
+    "rank": 392,
+    "count": 90683
+  },
+  {
+    "form": "haya",
+    "rank": 393,
+    "count": 90045
+  },
+  {
+    "form": "equipo",
+    "rank": 394,
+    "count": 89896
+  },
+  {
+    "form": "grande",
+    "rank": 395,
+    "count": 89873
+  },
+  {
+    "form": "punto",
+    "rank": 396,
+    "count": 89866
+  },
+  {
+    "form": "cuándo",
+    "rank": 397,
+    "count": 89670
+  },
+  {
+    "form": "algunos",
+    "rank": 398,
+    "count": 89433
+  },
+  {
+    "form": "hubiera",
+    "rank": 399,
+    "count": 89273
+  },
+  {
+    "form": "necesita",
+    "rank": 400,
+    "count": 89245
+  },
+  {
+    "form": "llegar",
+    "rank": 401,
+    "count": 88969
+  },
+  {
+    "form": "sigue",
+    "rank": 402,
+    "count": 88663
+  },
+  {
+    "form": "clase",
+    "rank": 403,
+    "count": 88660
+  },
+  {
+    "form": "pequeño",
+    "rank": 404,
+    "count": 88489
+  },
+  {
+    "form": "coche",
+    "rank": 405,
+    "count": 88440
+  },
+  {
+    "form": "cuatro",
+    "rank": 406,
+    "count": 88121
+  },
+  {
+    "form": "incluso",
+    "rank": 407,
+    "count": 88037
+  },
+  {
+    "form": "allá",
+    "rank": 408,
+    "count": 87797
+  },
+  {
+    "form": "tierra",
+    "rank": 409,
+    "count": 87621
+  },
+  {
+    "form": "primer",
+    "rank": 410,
+    "count": 87527
+  },
+  {
+    "form": "llama",
+    "rank": 411,
+    "count": 87389
+  },
+  {
+    "form": "difícil",
+    "rank": 412,
+    "count": 87320
+  },
+  {
+    "form": "aunque",
+    "rank": 413,
+    "count": 87267
+  },
+  {
+    "form": "hago",
+    "rank": 414,
+    "count": 87257
+  },
+  {
+    "form": "arriba",
+    "rank": 415,
+    "count": 87222
+  },
+  {
+    "form": "doctor",
+    "rank": 416,
+    "count": 86915
+  },
+  {
+    "form": "hiciste",
+    "rank": 417,
+    "count": 86570
+  },
+  {
+    "form": "dices",
+    "rank": 418,
+    "count": 86533
+  },
+  {
+    "form": "toma",
+    "rank": 419,
+    "count": 86526
+  },
+  {
+    "form": "guerra",
+    "rank": 420,
+    "count": 86390
+  },
+  {
+    "form": "pensar",
+    "rank": 421,
+    "count": 85868
+  },
+  {
+    "form": "última",
+    "rank": 422,
+    "count": 85824
+  },
+  {
+    "form": "loco",
+    "rank": 423,
+    "count": 85798
+  },
+  {
+    "form": "pueda",
+    "rank": 424,
+    "count": 85643
+  },
+  {
+    "form": "mujeres",
+    "rank": 425,
+    "count": 85243
+  },
+  {
+    "form": "sangre",
+    "rank": 426,
+    "count": 84836
+  },
+  {
+    "form": "fui",
+    "rank": 427,
+    "count": 84055
+  },
+  {
+    "form": "igual",
+    "rank": 428,
+    "count": 83970
+  },
+  {
+    "form": "vuelta",
+    "rank": 429,
+    "count": 83960
+  },
+  {
+    "form": "cuerpo",
+    "rank": 430,
+    "count": 83803
+  },
+  {
+    "form": "tenido",
+    "rank": 431,
+    "count": 83621
+  },
+  {
+    "form": "trabajar",
+    "rank": 432,
+    "count": 83389
+  },
+  {
+    "form": "deberías",
+    "rank": 434,
+    "count": 83237
+  },
+  {
+    "form": "juego",
+    "rank": 435,
+    "count": 82849
+  },
+  {
+    "form": "e",
+    "rank": 436,
+    "count": 82472
+  },
+  {
+    "form": "algunas",
+    "rank": 437,
+    "count": 81837
+  },
+  {
+    "form": "cree",
+    "rank": 438,
+    "count": 81425
+  },
+  {
+    "form": "entrar",
+    "rank": 439,
+    "count": 80937
+  },
+  {
+    "form": "fiesta",
+    "rank": 440,
+    "count": 80873
+  },
+  {
+    "form": "podía",
+    "rank": 441,
+    "count": 80674
+  },
+  {
+    "form": "oportunidad",
+    "rank": 442,
+    "count": 80414
+  },
+  {
+    "form": "auto",
+    "rank": 443,
+    "count": 80309
+  },
+  {
+    "form": "listo",
+    "rank": 444,
+    "count": 80206
+  },
+  {
+    "form": "quieren",
+    "rank": 445,
+    "count": 79912
+  },
+  {
+    "form": "debemos",
+    "rank": 446,
+    "count": 79538
+  },
+  {
+    "form": "estabas",
+    "rank": 447,
+    "count": 79454
+  },
+  {
+    "form": "final",
+    "rank": 448,
+    "count": 79450
+  },
+  {
+    "form": "necesitamos",
+    "rank": 449,
+    "count": 79442
+  },
+  {
+    "form": "muchos",
+    "rank": 450,
+    "count": 79380
+  },
+  {
+    "form": "vete",
+    "rank": 451,
+    "count": 79226
+  },
+  {
+    "form": "teléfono",
+    "rank": 452,
+    "count": 79128
+  },
+  {
+    "form": "meses",
+    "rank": 453,
+    "count": 78857
+  },
+  {
+    "form": "vivir",
+    "rank": 454,
+    "count": 78447
+  },
+  {
+    "form": "número",
+    "rank": 455,
+    "count": 78167
+  },
+  {
+    "form": "dar",
+    "rank": 456,
+    "count": 77809
+  },
+  {
+    "form": "posible",
+    "rank": 457,
+    "count": 77736
+  },
+  {
+    "form": "exactamente",
+    "rank": 458,
+    "count": 77622
+  },
+  {
+    "form": "abajo",
+    "rank": 459,
+    "count": 77402
+  },
+  {
+    "form": "hermana",
+    "rank": 460,
+    "count": 77389
+  },
+  {
+    "form": "escuela",
+    "rank": 461,
+    "count": 77280
+  },
+  {
+    "form": "habla",
+    "rank": 462,
+    "count": 76865
+  },
+  {
+    "form": "capitán",
+    "rank": 463,
+    "count": 76791
+  },
+  {
+    "form": "culpa",
+    "rank": 464,
+    "count": 76723
+  },
+  {
+    "form": "eran",
+    "rank": 465,
+    "count": 76250
+  },
+  {
+    "form": "atrás",
+    "rank": 466,
+    "count": 76115
+  },
+  {
+    "form": "ello",
+    "rank": 467,
+    "count": 76041
+  },
+  {
+    "form": "ido",
+    "rank": 468,
+    "count": 75908
+  },
+  {
+    "form": "chicas",
+    "rank": 469,
+    "count": 75819
+  },
+  {
+    "form": "esté",
+    "rank": 470,
+    "count": 75725
+  },
+  {
+    "form": "diciendo",
+    "rank": 471,
+    "count": 75650
+  },
+  {
+    "form": "pregunta",
+    "rank": 472,
+    "count": 75505
+  },
+  {
+    "form": "segundo",
+    "rank": 473,
+    "count": 75322
+  },
+  {
+    "form": "unas",
+    "rank": 474,
+    "count": 75223
+  },
+  {
+    "form": "fuerte",
+    "rank": 475,
+    "count": 75087
+  },
+  {
+    "form": "malo",
+    "rank": 476,
+    "count": 74832
+  },
+  {
+    "form": "dame",
+    "rank": 477,
+    "count": 74527
+  },
+  {
+    "form": "conozco",
+    "rank": 478,
+    "count": 74224
+  },
+  {
+    "form": "bebé",
+    "rank": 479,
+    "count": 74167
+  },
+  {
+    "form": "pasando",
+    "rank": 480,
+    "count": 74144
+  },
+  {
+    "form": "sabemos",
+    "rank": 481,
+    "count": 73751
+  },
+  {
+    "form": "mayor",
+    "rank": 482,
+    "count": 73552
+  },
+  {
+    "form": "vino",
+    "rank": 483,
+    "count": 73543
+  },
+  {
+    "form": "morir",
+    "rank": 484,
+    "count": 73528
+  },
+  {
+    "form": "comida",
+    "rank": 485,
+    "count": 73368
+  },
+  {
+    "form": "fácil",
+    "rank": 486,
+    "count": 73178
+  },
+  {
+    "form": "comer",
+    "rank": 487,
+    "count": 72915
+  },
+  {
+    "form": "lista",
+    "rank": 488,
+    "count": 72643
+  },
+  {
+    "form": "necesitas",
+    "rank": 489,
+    "count": 72549
+  },
+  {
+    "form": "creer",
+    "rank": 490,
+    "count": 72502
+  },
+  {
+    "form": "haga",
+    "rank": 491,
+    "count": 72244
+  },
+  {
+    "form": "probablemente",
+    "rank": 492,
+    "count": 71963
+  },
+  {
+    "form": "fueron",
+    "rank": 493,
+    "count": 71776
+  },
+  {
+    "form": "pensando",
+    "rank": 494,
+    "count": 71634
+  },
+  {
+    "form": "dime",
+    "rank": 495,
+    "count": 71272
+  },
+  {
+    "form": "habitación",
+    "rank": 496,
+    "count": 71255
+  },
+  {
+    "form": "tuve",
+    "rank": 497,
+    "count": 71094
+  },
+  {
+    "form": "hijos",
+    "rank": 498,
+    "count": 71090
+  },
+  {
+    "form": "buscando",
+    "rank": 499,
+    "count": 71073
+  },
+  {
+    "form": "padres",
+    "rank": 500,
+    "count": 70980
+  },
+  {
+    "form": "trata",
+    "rank": 501,
+    "count": 70846
+  },
+  {
+    "form": "joven",
+    "rank": 502,
+    "count": 70835
+  },
+  {
+    "form": "par",
+    "rank": 503,
+    "count": 70365
+  },
+  {
+    "form": "amo",
+    "rank": 504,
+    "count": 70112
+  },
+  {
+    "form": "podrías",
+    "rank": 505,
+    "count": 70044
+  },
+  {
+    "form": "tampoco",
+    "rank": 506,
+    "count": 69490
+  },
+  {
+    "form": "sola",
+    "rank": 507,
+    "count": 69300
+  },
+  {
+    "form": "hacen",
+    "rank": 508,
+    "count": 69014
+  },
+  {
+    "form": "única",
+    "rank": 509,
+    "count": 68795
+  },
+  {
+    "form": "medio",
+    "rank": 510,
+    "count": 68338
+  },
+  {
+    "form": "simplemente",
+    "rank": 511,
+    "count": 68319
+  },
+  {
+    "form": "dicen",
+    "rank": 512,
+    "count": 68012
+  },
+  {
+    "form": "seguir",
+    "rank": 513,
+    "count": 67981
+  },
+  {
+    "form": "sentido",
+    "rank": 514,
+    "count": 67438
+  },
+  {
+    "form": "saben",
+    "rank": 515,
+    "count": 67283
+  },
+  {
+    "form": "arma",
+    "rank": 516,
+    "count": 67277
+  },
+  {
+    "form": "dólares",
+    "rank": 517,
+    "count": 67108
+  },
+  {
+    "form": "pequeña",
+    "rank": 518,
+    "count": 67017
+  },
+  {
+    "form": "alto",
+    "rank": 519,
+    "count": 66797
+  },
+  {
+    "form": "hagas",
+    "rank": 520,
+    "count": 66796
+  },
+  {
+    "form": "lejos",
+    "rank": 521,
+    "count": 66637
+  },
+  {
+    "form": "segura",
+    "rank": 522,
+    "count": 66561
+  },
+  {
+    "form": "esperar",
+    "rank": 523,
+    "count": 66469
+  },
+  {
+    "form": "puta",
+    "rank": 524,
+    "count": 66312
+  },
+  {
+    "form": "seis",
+    "rank": 525,
+    "count": 65572
+  },
+  {
+    "form": "estaban",
+    "rank": 526,
+    "count": 65317
+  },
+  {
+    "form": "estuvo",
+    "rank": 527,
+    "count": 65299
+  },
+  {
+    "form": "palabra",
+    "rank": 528,
+    "count": 65229
+  },
+  {
+    "form": "seguridad",
+    "rank": 529,
+    "count": 64889
+  },
+  {
+    "form": "preocupes",
+    "rank": 530,
+    "count": 64780
+  },
+  {
+    "form": "oficina",
+    "rank": 531,
+    "count": 64687
+  },
+  {
+    "form": "esperando",
+    "rank": 532,
+    "count": 64666
+  },
+  {
+    "form": "cama",
+    "rank": 533,
+    "count": 64395
+  },
+  {
+    "form": "matar",
+    "rank": 534,
+    "count": 64019
+  },
+  {
+    "form": "queda",
+    "rank": 535,
+    "count": 63964
+  },
+  {
+    "form": "último",
+    "rank": 536,
+    "count": 63489
+  },
+  {
+    "form": "acerca",
+    "rank": 537,
+    "count": 63467
+  },
+  {
+    "form": "iré",
+    "rank": 538,
+    "count": 63375
+  },
+  {
+    "form": "luz",
+    "rank": 539,
+    "count": 63192
+  },
+  {
+    "form": "además",
+    "rank": 540,
+    "count": 63105
+  },
+  {
+    "form": "oído",
+    "rank": 541,
+    "count": 62992
+  },
+  {
+    "form": "dio",
+    "rank": 542,
+    "count": 62923
+  },
+  {
+    "form": "maldita",
+    "rank": 543,
+    "count": 62886
+  },
+  {
+    "form": "demonios",
+    "rank": 544,
+    "count": 62823
+  },
+  {
+    "form": "estará",
+    "rank": 545,
+    "count": 62819
+  },
+  {
+    "form": "tenga",
+    "rank": 546,
+    "count": 62447
+  },
+  {
+    "form": "habría",
+    "rank": 547,
+    "count": 62446
+  },
+  {
+    "form": "recuerdo",
+    "rank": 548,
+    "count": 62387
+  },
+  {
+    "form": "nuestras",
+    "rank": 549,
+    "count": 62326
+  },
+  {
+    "form": "correcto",
+    "rank": 550,
+    "count": 62220
+  },
+  {
+    "form": "sitio",
+    "rank": 551,
+    "count": 61957
+  },
+  {
+    "form": "siendo",
+    "rank": 552,
+    "count": 61904
+  },
+  {
+    "form": "verte",
+    "rank": 553,
+    "count": 61762
+  },
+  {
+    "form": "dormir",
+    "rank": 554,
+    "count": 61454
+  },
+  {
+    "form": "marido",
+    "rank": 555,
+    "count": 61445
+  },
+  {
+    "form": "di",
+    "rank": 556,
+    "count": 61255
+  },
+  {
+    "form": "idiota",
+    "rank": 557,
+    "count": 60915
+  },
+  {
+    "form": "conseguir",
+    "rank": 558,
+    "count": 60906
+  },
+  {
+    "form": "cuanto",
+    "rank": 559,
+    "count": 60903
+  },
+  {
+    "form": "ayudar",
+    "rank": 560,
+    "count": 60869
+  },
+  {
+    "form": "paz",
+    "rank": 561,
+    "count": 60780
+  },
+  {
+    "form": "murió",
+    "rank": 563,
+    "count": 60045
+  },
+  {
+    "form": "pueblo",
+    "rank": 564,
+    "count": 59771
+  },
+  {
+    "form": "vivo",
+    "rank": 565,
+    "count": 59665
+  },
+  {
+    "form": "minuto",
+    "rank": 567,
+    "count": 59523
+  },
+  {
+    "form": "paso",
+    "rank": 568,
+    "count": 59466
+  },
+  {
+    "form": "basta",
+    "rank": 569,
+    "count": 59338
+  },
+  {
+    "form": "dado",
+    "rank": 570,
+    "count": 59263
+  },
+  {
+    "form": "peor",
+    "rank": 571,
+    "count": 59138
+  },
+  {
+    "form": "anoche",
+    "rank": 572,
+    "count": 59038
+  },
+  {
+    "form": "venido",
+    "rank": 573,
+    "count": 58884
+  },
+  {
+    "form": "plan",
+    "rank": 574,
+    "count": 58669
+  },
+  {
+    "form": "piensa",
+    "rank": 575,
+    "count": 58378
+  },
+  {
+    "form": "deberíamos",
+    "rank": 576,
+    "count": 58074
+  },
+  {
+    "form": "llamar",
+    "rank": 577,
+    "count": 57983
+  },
+  {
+    "form": "diga",
+    "rank": 578,
+    "count": 57799
+  },
+  {
+    "form": "país",
+    "rank": 579,
+    "count": 57701
+  },
+  {
+    "form": "pienso",
+    "rank": 580,
+    "count": 57409
+  },
+  {
+    "form": "digas",
+    "rank": 581,
+    "count": 57261
+  },
+  {
+    "form": "diablos",
+    "rank": 582,
+    "count": 57217
+  },
+  {
+    "form": "perdón",
+    "rank": 583,
+    "count": 57034
+  },
+  {
+    "form": "grandes",
+    "rank": 584,
+    "count": 56756
+  },
+  {
+    "form": "mucha",
+    "rank": 585,
+    "count": 56610
+  },
+  {
+    "form": "perdido",
+    "rank": 586,
+    "count": 56602
+  },
+  {
+    "form": "lleva",
+    "rank": 587,
+    "count": 56270
+  },
+  {
+    "form": "fuego",
+    "rank": 588,
+    "count": 56180
+  },
+  {
+    "form": "otras",
+    "rank": 589,
+    "count": 56054
+  },
+  {
+    "form": "diez",
+    "rank": 590,
+    "count": 56022
+  },
+  {
+    "form": "hospital",
+    "rank": 591,
+    "count": 55856
+  },
+  {
+    "form": "falta",
+    "rank": 592,
+    "count": 55752
+  },
+  {
+    "form": "maldito",
+    "rank": 593,
+    "count": 55699
+  },
+  {
+    "form": "llamado",
+    "rank": 594,
+    "count": 55684
+  },
+  {
+    "form": "niña",
+    "rank": 595,
+    "count": 55671
+  },
+  {
+    "form": "tuvo",
+    "rank": 596,
+    "count": 55645
+  },
+  {
+    "form": "semanas",
+    "rank": 598,
+    "count": 55258
+  },
+  {
+    "form": "llevar",
+    "rank": 599,
+    "count": 55209
+  },
+  {
+    "form": "señorita",
+    "rank": 600,
+    "count": 55170
+  },
+  {
+    "form": "calle",
+    "rank": 601,
+    "count": 54996
+  },
+  {
+    "form": "libro",
+    "rank": 602,
+    "count": 54901
+  },
+  {
+    "form": "café",
+    "rank": 603,
+    "count": 54551
+  },
+  {
+    "form": "especial",
+    "rank": 604,
+    "count": 54393
+  },
+  {
+    "form": "cual",
+    "rank": 605,
+    "count": 54379
+  },
+  {
+    "form": "poner",
+    "rank": 606,
+    "count": 54317
+  },
+  {
+    "form": "acaba",
+    "rank": 607,
+    "count": 54236
+  },
+  {
+    "form": "afuera",
+    "rank": 608,
+    "count": 54166
+  },
+  {
+    "form": "orden",
+    "rank": 609,
+    "count": 54155
+  },
+  {
+    "form": "perro",
+    "rank": 610,
+    "count": 54125
+  },
+  {
+    "form": "increíble",
+    "rank": 611,
+    "count": 54119
+  },
+  {
+    "form": "prueba",
+    "rank": 612,
+    "count": 54118
+  },
+  {
+    "form": "rey",
+    "rank": 613,
+    "count": 54106
+  },
+  {
+    "form": "música",
+    "rank": 614,
+    "count": 53983
+  },
+  {
+    "form": "querida",
+    "rank": 615,
+    "count": 53938
+  },
+  {
+    "form": "éste",
+    "rank": 616,
+    "count": 53927
+  },
+  {
+    "form": "duro",
+    "rank": 617,
+    "count": 53878
+  },
+  {
+    "form": "hacemos",
+    "rank": 618,
+    "count": 53876
+  },
+  {
+    "form": "cuarto",
+    "rank": 619,
+    "count": 53671
+  },
+  {
+    "form": "mía",
+    "rank": 620,
+    "count": 53618
+  },
+  {
+    "form": "piensas",
+    "rank": 621,
+    "count": 53484
+  },
+  {
+    "form": "empezar",
+    "rank": 622,
+    "count": 53400
+  },
+  {
+    "form": "queremos",
+    "rank": 623,
+    "count": 53326
+  },
+  {
+    "form": "viaje",
+    "rank": 624,
+    "count": 53199
+  },
+  {
+    "form": "diré",
+    "rank": 625,
+    "count": 53140
+  },
+  {
+    "form": "querido",
+    "rank": 626,
+    "count": 53115
+  },
+  {
+    "form": "cielo",
+    "rank": 627,
+    "count": 53092
+  },
+  {
+    "form": "haría",
+    "rank": 628,
+    "count": 53058
+  },
+  {
+    "form": "detrás",
+    "rank": 629,
+    "count": 53020
+  },
+  {
+    "form": "jugar",
+    "rank": 630,
+    "count": 52990
+  },
+  {
+    "form": "preguntas",
+    "rank": 631,
+    "count": 52937
+  },
+  {
+    "form": "real",
+    "rank": 632,
+    "count": 52905
+  },
+  {
+    "form": "película",
+    "rank": 633,
+    "count": 52826
+  },
+  {
+    "form": "libre",
+    "rank": 634,
+    "count": 52777
+  },
+  {
+    "form": "llamada",
+    "rank": 635,
+    "count": 52544
+  },
+  {
+    "form": "puesto",
+    "rank": 636,
+    "count": 52527
+  },
+  {
+    "form": "resto",
+    "rank": 637,
+    "count": 52338
+  },
+  {
+    "form": "buscar",
+    "rank": 638,
+    "count": 52309
+  },
+  {
+    "form": "ropa",
+    "rank": 639,
+    "count": 52251
+  },
+  {
+    "form": "extraño",
+    "rank": 640,
+    "count": 52164
+  },
+  {
+    "form": "suena",
+    "rank": 641,
+    "count": 52116
+  },
+  {
+    "form": "cambio",
+    "rank": 642,
+    "count": 52026
+  },
+  {
+    "form": "vemos",
+    "rank": 643,
+    "count": 51991
+  },
+  {
+    "form": "agente",
+    "rank": 644,
+    "count": 51776
+  },
+  {
+    "form": "millones",
+    "rank": 645,
+    "count": 51748
+  },
+  {
+    "form": "irme",
+    "rank": 646,
+    "count": 51671
+  },
+  {
+    "form": "mala",
+    "rank": 647,
+    "count": 51389
+  },
+  {
+    "form": "habrá",
+    "rank": 648,
+    "count": 51335
+  },
+  {
+    "form": "palabras",
+    "rank": 649,
+    "count": 51081
+  },
+  {
+    "form": "vuelve",
+    "rank": 650,
+    "count": 51062
+  },
+  {
+    "form": "perder",
+    "rank": 651,
+    "count": 50992
+  },
+  {
+    "form": "entiendes",
+    "rank": 652,
+    "count": 50798
+  },
+  {
+    "form": "hará",
+    "rank": 653,
+    "count": 50785
+  },
+  {
+    "form": "modo",
+    "rank": 654,
+    "count": 50782
+  },
+  {
+    "form": "general",
+    "rank": 655,
+    "count": 50620
+  },
+  {
+    "form": "presidente",
+    "rank": 656,
+    "count": 50532
+  },
+  {
+    "form": "raro",
+    "rank": 657,
+    "count": 50456
+  },
+  {
+    "form": "perfecto",
+    "rank": 658,
+    "count": 50455
+  },
+  {
+    "form": "trabajando",
+    "rank": 659,
+    "count": 50430
+  },
+  {
+    "form": "tratando",
+    "rank": 660,
+    "count": 50314
+  },
+  {
+    "form": "trato",
+    "rank": 661,
+    "count": 50228
+  },
+  {
+    "form": "información",
+    "rank": 662,
+    "count": 50140
+  },
+  {
+    "form": "conoces",
+    "rank": 663,
+    "count": 49967
+  },
+  {
+    "form": "derecho",
+    "rank": 664,
+    "count": 49842
+  },
+  {
+    "form": "quieras",
+    "rank": 665,
+    "count": 49795
+  },
+  {
+    "form": "usar",
+    "rank": 666,
+    "count": 49673
+  },
+  {
+    "form": "ayer",
+    "rank": 667,
+    "count": 49547
+  },
+  {
+    "form": "sexo",
+    "rank": 668,
+    "count": 49506
+  },
+  {
+    "form": "podríamos",
+    "rank": 669,
+    "count": 49478
+  },
+  {
+    "form": "noticias",
+    "rank": 671,
+    "count": 49349
+  },
+  {
+    "form": "odio",
+    "rank": 672,
+    "count": 49209
+  },
+  {
+    "form": "asesino",
+    "rank": 673,
+    "count": 49132
+  },
+  {
+    "form": "demás",
+    "rank": 674,
+    "count": 49041
+  },
+  {
+    "form": "estaré",
+    "rank": 675,
+    "count": 48849
+  },
+  {
+    "form": "frente",
+    "rank": 676,
+    "count": 48656
+  },
+  {
+    "form": "armas",
+    "rank": 677,
+    "count": 48389
+  },
+  {
+    "form": "control",
+    "rank": 678,
+    "count": 48370
+  },
+  {
+    "form": "divertido",
+    "rank": 679,
+    "count": 48201
+  },
+  {
+    "form": "acabo",
+    "rank": 680,
+    "count": 48138
+  },
+  {
+    "form": "asunto",
+    "rank": 681,
+    "count": 48117
+  },
+  {
+    "form": "decirle",
+    "rank": 682,
+    "count": 48046
+  },
+  {
+    "form": "uh",
+    "rank": 683,
+    "count": 47979
+  },
+  {
+    "form": "grupo",
+    "rank": 684,
+    "count": 47972
+  },
+  {
+    "form": "encontrado",
+    "rank": 685,
+    "count": 47948
+  },
+  {
+    "form": "recuerdas",
+    "rank": 686,
+    "count": 47946
+  },
+  {
+    "form": "encima",
+    "rank": 687,
+    "count": 47618
+  },
+  {
+    "form": "cállate",
+    "rank": 688,
+    "count": 47585
+  },
+  {
+    "form": "amiga",
+    "rank": 689,
+    "count": 47397
+  },
+  {
+    "form": "atención",
+    "rank": 690,
+    "count": 47354
+  },
+  {
+    "form": "diferente",
+    "rank": 692,
+    "count": 47042
+  },
+  {
+    "form": "mensaje",
+    "rank": 693,
+    "count": 46750
+  },
+  {
+    "form": "sino",
+    "rank": 694,
+    "count": 46669
+  },
+  {
+    "form": "sucede",
+    "rank": 695,
+    "count": 46665
+  },
+  {
+    "form": "daño",
+    "rank": 696,
+    "count": 46589
+  },
+  {
+    "form": "cambiar",
+    "rank": 697,
+    "count": 46480
+  },
+  {
+    "form": "siguiente",
+    "rank": 698,
+    "count": 46409
+  },
+  {
+    "form": "seas",
+    "rank": 699,
+    "count": 46388
+  },
+  {
+    "form": "dejó",
+    "rank": 700,
+    "count": 46360
+  },
+  {
+    "form": "boca",
+    "rank": 701,
+    "count": 46248
+  },
+  {
+    "form": "error",
+    "rank": 702,
+    "count": 46226
+  },
+  {
+    "form": "jamás",
+    "rank": 703,
+    "count": 46006
+  },
+  {
+    "form": "largo",
+    "rank": 704,
+    "count": 45914
+  },
+  {
+    "form": "baño",
+    "rank": 705,
+    "count": 45781
+  },
+  {
+    "form": "mil",
+    "rank": 706,
+    "count": 45755
+  },
+  {
+    "form": "médico",
+    "rank": 707,
+    "count": 45754
+  },
+  {
+    "form": "pena",
+    "rank": 708,
+    "count": 45576
+  },
+  {
+    "form": "decirte",
+    "rank": 709,
+    "count": 45385
+  },
+  {
+    "form": "secreto",
+    "rank": 710,
+    "count": 45347
+  },
+  {
+    "form": "sueño",
+    "rank": 711,
+    "count": 45324
+  },
+  {
+    "form": "pensaba",
+    "rank": 712,
+    "count": 45206
+  },
+  {
+    "form": "voz",
+    "rank": 713,
+    "count": 44934
+  },
+  {
+    "form": "novia",
+    "rank": 714,
+    "count": 44928
+  },
+  {
+    "form": "futuro",
+    "rank": 715,
+    "count": 44888
+  },
+  {
+    "form": "propia",
+    "rank": 717,
+    "count": 44838
+  },
+  {
+    "form": "siente",
+    "rank": 718,
+    "count": 44617
+  },
+  {
+    "form": "haz",
+    "rank": 719,
+    "count": 44410
+  },
+  {
+    "form": "estuve",
+    "rank": 720,
+    "count": 44325
+  },
+  {
+    "form": "supone",
+    "rank": 721,
+    "count": 44048
+  },
+  {
+    "form": "ésta",
+    "rank": 722,
+    "count": 43936
+  },
+  {
+    "form": "deben",
+    "rank": 723,
+    "count": 43861
+  },
+  {
+    "form": "encontré",
+    "rank": 724,
+    "count": 43853
+  },
+  {
+    "form": "fuerza",
+    "rank": 725,
+    "count": 43853
+  },
+  {
+    "form": "dile",
+    "rank": 726,
+    "count": 43846
+  },
+  {
+    "form": "estábamos",
+    "rank": 727,
+    "count": 43775
+  },
+  {
+    "form": "vuelto",
+    "rank": 729,
+    "count": 43504
+  },
+  {
+    "form": "edad",
+    "rank": 730,
+    "count": 43491
+  },
+  {
+    "form": "ambos",
+    "rank": 731,
+    "count": 43407
+  },
+  {
+    "form": "cita",
+    "rank": 732,
+    "count": 43368
+  },
+  {
+    "form": "aire",
+    "rank": 733,
+    "count": 43331
+  },
+  {
+    "form": "darle",
+    "rank": 734,
+    "count": 43260
+  },
+  {
+    "form": "dolor",
+    "rank": 735,
+    "count": 43224
+  },
+  {
+    "form": "verlo",
+    "rank": 736,
+    "count": 43094
+  },
+  {
+    "form": "pie",
+    "rank": 737,
+    "count": 43032
+  },
+  {
+    "form": "campo",
+    "rank": 738,
+    "count": 43018
+  },
+  {
+    "form": "negro",
+    "rank": 739,
+    "count": 42945
+  },
+  {
+    "form": "adónde",
+    "rank": 740,
+    "count": 42931
+  },
+  {
+    "form": "vio",
+    "rank": 741,
+    "count": 42902
+  },
+  {
+    "form": "asesinato",
+    "rank": 742,
+    "count": 42860
+  },
+  {
+    "form": "encanta",
+    "rank": 743,
+    "count": 42849
+  },
+  {
+    "form": "disculpe",
+    "rank": 744,
+    "count": 42721
+  },
+  {
+    "form": "mire",
+    "rank": 745,
+    "count": 42694
+  },
+  {
+    "form": "sistema",
+    "rank": 746,
+    "count": 42658
+  },
+  {
+    "form": "pobre",
+    "rank": 747,
+    "count": 42642
+  },
+  {
+    "form": "tuyo",
+    "rank": 748,
+    "count": 42554
+  },
+  {
+    "form": "gusto",
+    "rank": 749,
+    "count": 42466
+  },
+  {
+    "form": "lamento",
+    "rank": 750,
+    "count": 42360
+  },
+  {
+    "form": "estaría",
+    "rank": 751,
+    "count": 42341
+  },
+  {
+    "form": "ganar",
+    "rank": 752,
+    "count": 42339
+  },
+  {
+    "form": "fuiste",
+    "rank": 753,
+    "count": 42252
+  },
+  {
+    "form": "mente",
+    "rank": 754,
+    "count": 42232
+  },
+  {
+    "form": "llegado",
+    "rank": 755,
+    "count": 42170
+  },
+  {
+    "form": "negocio",
+    "rank": 756,
+    "count": 42111
+  },
+  {
+    "form": "ay",
+    "rank": 758,
+    "count": 41648
+  },
+  {
+    "form": "alrededor",
+    "rank": 759,
+    "count": 41577
+  },
+  {
+    "form": "tras",
+    "rank": 760,
+    "count": 41558
+  },
+  {
+    "form": "situación",
+    "rank": 761,
+    "count": 41444
+  },
+  {
+    "form": "foto",
+    "rank": 762,
+    "count": 41343
+  },
+  {
+    "form": "pelo",
+    "rank": 763,
+    "count": 41297
+  },
+  {
+    "form": "ocurre",
+    "rank": 764,
+    "count": 41292
+  },
+  {
+    "form": "llamo",
+    "rank": 765,
+    "count": 41289
+  },
+  {
+    "form": "mató",
+    "rank": 766,
+    "count": 41282
+  },
+  {
+    "form": "loca",
+    "rank": 767,
+    "count": 41245
+  },
+  {
+    "form": "quiera",
+    "rank": 768,
+    "count": 41232
+  },
+  {
+    "form": "hotel",
+    "rank": 769,
+    "count": 41214
+  },
+  {
+    "form": "sientes",
+    "rank": 770,
+    "count": 41166
+  },
+  {
+    "form": "mitad",
+    "rank": 771,
+    "count": 41063
+  },
+  {
+    "form": "próxima",
+    "rank": 772,
+    "count": 41034
+  },
+  {
+    "form": "hablas",
+    "rank": 773,
+    "count": 40987
+  },
+  {
+    "form": "funciona",
+    "rank": 775,
+    "count": 40965
+  },
+  {
+    "form": "recuerda",
+    "rank": 776,
+    "count": 40937
+  },
+  {
+    "form": "abogado",
+    "rank": 777,
+    "count": 40916
+  },
+  {
+    "form": "pagar",
+    "rank": 778,
+    "count": 40883
+  },
+  {
+    "form": "propio",
+    "rank": 779,
+    "count": 40869
+  },
+  {
+    "form": "compañía",
+    "rank": 781,
+    "count": 40813
+  },
+  {
+    "form": "personal",
+    "rank": 782,
+    "count": 40785
+  },
+  {
+    "form": "terminado",
+    "rank": 783,
+    "count": 40779
+  },
+  {
+    "form": "viste",
+    "rank": 784,
+    "count": 40677
+  },
+  {
+    "form": "oficial",
+    "rank": 785,
+    "count": 40542
+  },
+  {
+    "form": "cena",
+    "rank": 786,
+    "count": 40529
+  },
+  {
+    "form": "conoce",
+    "rank": 788,
+    "count": 40391
+  },
+  {
+    "form": "relación",
+    "rank": 789,
+    "count": 40388
+  },
+  {
+    "form": "llegó",
+    "rank": 790,
+    "count": 40336
+  },
+  {
+    "form": "tenías",
+    "rank": 791,
+    "count": 40331
+  },
+  {
+    "form": "montón",
+    "rank": 792,
+    "count": 40225
+  },
+  {
+    "form": "accidente",
+    "rank": 793,
+    "count": 40215
+  },
+  {
+    "form": "mejores",
+    "rank": 794,
+    "count": 40207
+  },
+  {
+    "form": "creí",
+    "rank": 795,
+    "count": 40169
+  },
+  {
+    "form": "bonito",
+    "rank": 796,
+    "count": 40147
+  },
+  {
+    "form": "pase",
+    "rank": 797,
+    "count": 40054
+  },
+  {
+    "form": "través",
+    "rank": 798,
+    "count": 40025
+  },
+  {
+    "form": "estúpido",
+    "rank": 799,
+    "count": 39978
+  },
+  {
+    "form": "sentir",
+    "rank": 800,
+    "count": 39891
+  },
+  {
+    "form": "ellas",
+    "rank": 801,
+    "count": 39866
+  },
+  {
+    "form": "caballeros",
+    "rank": 802,
+    "count": 39668
+  },
+  {
+    "form": "vive",
+    "rank": 803,
+    "count": 39616
+  },
+  {
+    "form": "caja",
+    "rank": 804,
+    "count": 39475
+  },
+  {
+    "form": "línea",
+    "rank": 805,
+    "count": 39413
+  },
+  {
+    "form": "eras",
+    "rank": 806,
+    "count": 39406
+  },
+  {
+    "form": "vista",
+    "rank": 807,
+    "count": 39356
+  },
+  {
+    "form": "pudo",
+    "rank": 808,
+    "count": 39304
+  },
+  {
+    "form": "tranquilo",
+    "rank": 810,
+    "count": 39255
+  },
+  {
+    "form": "sol",
+    "rank": 812,
+    "count": 38999
+  },
+  {
+    "form": "dan",
+    "rank": 813,
+    "count": 38983
+  },
+  {
+    "form": "centro",
+    "rank": 814,
+    "count": 38936
+  },
+  {
+    "form": "mes",
+    "rank": 815,
+    "count": 38908
+  },
+  {
+    "form": "haremos",
+    "rank": 816,
+    "count": 38901
+  },
+  {
+    "form": "comprar",
+    "rank": 817,
+    "count": 38836
+  },
+  {
+    "form": "quédate",
+    "rank": 818,
+    "count": 38766
+  },
+  {
+    "form": "totalmente",
+    "rank": 819,
+    "count": 38658
+  },
+  {
+    "form": "tienda",
+    "rank": 820,
+    "count": 38566
+  },
+  {
+    "form": "completamente",
+    "rank": 821,
+    "count": 38459
+  },
+  {
+    "form": "mesa",
+    "rank": 822,
+    "count": 38436
+  },
+  {
+    "form": "hambre",
+    "rank": 823,
+    "count": 38365
+  },
+  {
+    "form": "tonto",
+    "rank": 826,
+    "count": 38251
+  },
+  {
+    "form": "gustan",
+    "rank": 827,
+    "count": 38250
+  },
+  {
+    "form": "entendido",
+    "rank": 828,
+    "count": 38140
+  },
+  {
+    "form": "respuesta",
+    "rank": 829,
+    "count": 38124
+  },
+  {
+    "form": "novio",
+    "rank": 830,
+    "count": 38011
+  },
+  {
+    "form": "carta",
+    "rank": 831,
+    "count": 37860
+  },
+  {
+    "form": "muchachos",
+    "rank": 832,
+    "count": 37822
+  },
+  {
+    "form": "salvo",
+    "rank": 833,
+    "count": 37813
+  },
+  {
+    "form": "normal",
+    "rank": 834,
+    "count": 37794
+  },
+  {
+    "form": "muchacho",
+    "rank": 836,
+    "count": 37746
+  },
+  {
+    "form": "barco",
+    "rank": 837,
+    "count": 37746
+  },
+  {
+    "form": "placer",
+    "rank": 838,
+    "count": 37689
+  },
+  {
+    "form": "pude",
+    "rank": 840,
+    "count": 37664
+  },
+  {
+    "form": "siete",
+    "rank": 841,
+    "count": 37656
+  },
+  {
+    "form": "traje",
+    "rank": 842,
+    "count": 37650
+  },
+  {
+    "form": "pruebas",
+    "rank": 843,
+    "count": 37589
+  },
+  {
+    "form": "dirección",
+    "rank": 844,
+    "count": 37569
+  },
+  {
+    "form": "imposible",
+    "rank": 845,
+    "count": 37530
+  },
+  {
+    "form": "sean",
+    "rank": 846,
+    "count": 37522
+  },
+  {
+    "form": "blanco",
+    "rank": 847,
+    "count": 37402
+  },
+  {
+    "form": "dijeron",
+    "rank": 848,
+    "count": 37370
+  },
+  {
+    "form": "quisiera",
+    "rank": 850,
+    "count": 37131
+  },
+  {
+    "form": "acá",
+    "rank": 851,
+    "count": 36929
+  },
+  {
+    "form": "profesor",
+    "rank": 852,
+    "count": 36809
+  },
+  {
+    "form": "tendrá",
+    "rank": 853,
+    "count": 36737
+  },
+  {
+    "form": "carrera",
+    "rank": 854,
+    "count": 36568
+  },
+  {
+    "form": "servicio",
+    "rank": 855,
+    "count": 36512
+  },
+  {
+    "form": "hermosa",
+    "rank": 856,
+    "count": 36460
+  },
+  {
+    "form": "ley",
+    "rank": 857,
+    "count": 36425
+  },
+  {
+    "form": "hubo",
+    "rank": 858,
+    "count": 36385
+  },
+  {
+    "form": "programa",
+    "rank": 859,
+    "count": 36348
+  },
+  {
+    "form": "dejado",
+    "rank": 860,
+    "count": 36200
+  },
+  {
+    "form": "cumpleaños",
+    "rank": 861,
+    "count": 36186
+  },
+  {
+    "form": "boda",
+    "rank": 862,
+    "count": 36170
+  },
+  {
+    "form": "reunión",
+    "rank": 863,
+    "count": 36071
+  },
+  {
+    "form": "universidad",
+    "rank": 864,
+    "count": 36044
+  },
+  {
+    "form": "canción",
+    "rank": 865,
+    "count": 35959
+  },
+  {
+    "form": "culo",
+    "rank": 866,
+    "count": 35922
+  },
+  {
+    "form": "espere",
+    "rank": 867,
+    "count": 35914
+  },
+  {
+    "form": "decirme",
+    "rank": 868,
+    "count": 35758
+  },
+  {
+    "form": "tengas",
+    "rank": 869,
+    "count": 35753
+  },
+  {
+    "form": "hacía",
+    "rank": 870,
+    "count": 35737
+  },
+  {
+    "form": "cualquiera",
+    "rank": 871,
+    "count": 35660
+  },
+  {
+    "form": "sala",
+    "rank": 872,
+    "count": 35605
+  },
+  {
+    "form": "sal",
+    "rank": 873,
+    "count": 35582
+  },
+  {
+    "form": "llevo",
+    "rank": 874,
+    "count": 35548
+  },
+  {
+    "form": "interesante",
+    "rank": 875,
+    "count": 35495
+  },
+  {
+    "form": "estés",
+    "rank": 876,
+    "count": 35474
+  },
+  {
+    "form": "tendrás",
+    "rank": 877,
+    "count": 35414
+  },
+  {
+    "form": "entra",
+    "rank": 878,
+    "count": 35332
+  },
+  {
+    "form": "carajo",
+    "rank": 879,
+    "count": 35224
+  },
+  {
+    "form": "suelo",
+    "rank": 880,
+    "count": 35223
+  },
+  {
+    "form": "hicieron",
+    "rank": 881,
+    "count": 35197
+  },
+  {
+    "form": "necesario",
+    "rank": 882,
+    "count": 35155
+  },
+  {
+    "form": "horrible",
+    "rank": 883,
+    "count": 35139
+  },
+  {
+    "form": "detective",
+    "rank": 884,
+    "count": 35112
+  },
+  {
+    "form": "club",
+    "rank": 885,
+    "count": 35008
+  },
+  {
+    "form": "siéntate",
+    "rank": 886,
+    "count": 34958
+  },
+  {
+    "form": "maldición",
+    "rank": 888,
+    "count": 34829
+  },
+  {
+    "form": "decisión",
+    "rank": 889,
+    "count": 34808
+  },
+  {
+    "form": "escuchar",
+    "rank": 890,
+    "count": 34758
+  },
+  {
+    "form": "embargo",
+    "rank": 891,
+    "count": 34628
+  },
+  {
+    "form": "fotos",
+    "rank": 892,
+    "count": 34616
+  },
+  {
+    "form": "intentando",
+    "rank": 893,
+    "count": 34615
+  },
+  {
+    "form": "prisa",
+    "rank": 894,
+    "count": 34572
+  },
+  {
+    "form": "abuela",
+    "rank": 895,
+    "count": 34514
+  },
+  {
+    "form": "decía",
+    "rank": 896,
+    "count": 34496
+  },
+  {
+    "form": "muerta",
+    "rank": 897,
+    "count": 34459
+  },
+  {
+    "form": "silencio",
+    "rank": 898,
+    "count": 34417
+  },
+  {
+    "form": "dulce",
+    "rank": 899,
+    "count": 34352
+  },
+  {
+    "form": "gobierno",
+    "rank": 900,
+    "count": 34313
+  },
+  {
+    "form": "salió",
+    "rank": 901,
+    "count": 34295
+  },
+  {
+    "form": "avión",
+    "rank": 902,
+    "count": 34244
+  },
+  {
+    "form": "llamó",
+    "rank": 903,
+    "count": 34191
+  },
+  {
+    "form": "temo",
+    "rank": 904,
+    "count": 34180
+  },
+  {
+    "form": "cárcel",
+    "rank": 905,
+    "count": 34151
+  },
+  {
+    "form": "nave",
+    "rank": 906,
+    "count": 34139
+  },
+  {
+    "form": "terrible",
+    "rank": 907,
+    "count": 34081
+  },
+  {
+    "form": "media",
+    "rank": 908,
+    "count": 34070
+  },
+  {
+    "form": "muertos",
+    "rank": 909,
+    "count": 34008
+  },
+  {
+    "form": "vámonos",
+    "rank": 910,
+    "count": 33993
+  },
+  {
+    "form": "amable",
+    "rank": 911,
+    "count": 33946
+  },
+  {
+    "form": "cámara",
+    "rank": 912,
+    "count": 33907
+  },
+  {
+    "form": "terminar",
+    "rank": 913,
+    "count": 33856
+  },
+  {
+    "form": "regalo",
+    "rank": 914,
+    "count": 33847
+  },
+  {
+    "form": "ocho",
+    "rank": 915,
+    "count": 33714
+  },
+  {
+    "form": "pudiera",
+    "rank": 916,
+    "count": 33678
+  },
+  {
+    "form": "prometo",
+    "rank": 917,
+    "count": 33666
+  },
+  {
+    "form": "teniente",
+    "rank": 918,
+    "count": 33665
+  },
+  {
+    "form": "broma",
+    "rank": 919,
+    "count": 33575
+  },
+  {
+    "form": "negocios",
+    "rank": 920,
+    "count": 33558
+  },
+  {
+    "form": "acabó",
+    "rank": 921,
+    "count": 33558
+  },
+  {
+    "form": "partes",
+    "rank": 922,
+    "count": 33545
+  },
+  {
+    "form": "gracioso",
+    "rank": 923,
+    "count": 33513
+  },
+  {
+    "form": "papel",
+    "rank": 924,
+    "count": 33482
+  },
+  {
+    "form": "navidad",
+    "rank": 925,
+    "count": 33472
+  },
+  {
+    "form": "capaz",
+    "rank": 926,
+    "count": 33406
+  },
+  {
+    "form": "das",
+    "rank": 927,
+    "count": 33383
+  },
+  {
+    "form": "ataque",
+    "rank": 928,
+    "count": 33322
+  },
+  {
+    "form": "querías",
+    "rank": 929,
+    "count": 33266
+  },
+  {
+    "form": "diría",
+    "rank": 930,
+    "count": 33151
+  },
+  {
+    "form": "deseo",
+    "rank": 931,
+    "count": 33088
+  },
+  {
+    "form": "ten",
+    "rank": 932,
+    "count": 33085
+  },
+  {
+    "form": "juro",
+    "rank": 933,
+    "count": 33084
+  },
+  {
+    "form": "principio",
+    "rank": 934,
+    "count": 33040
+  },
+  {
+    "form": "mantener",
+    "rank": 935,
+    "count": 32936
+  },
+  {
+    "form": "don",
+    "rank": 936,
+    "count": 32907
+  },
+  {
+    "form": "investigación",
+    "rank": 937,
+    "count": 32888
+  },
+  {
+    "form": "delante",
+    "rank": 938,
+    "count": 32686
+  },
+  {
+    "form": "vayas",
+    "rank": 939,
+    "count": 32658
+  },
+  {
+    "form": "basura",
+    "rank": 940,
+    "count": 32581
+  },
+  {
+    "form": "ejército",
+    "rank": 941,
+    "count": 32570
+  },
+  {
+    "form": "esposo",
+    "rank": 942,
+    "count": 32450
+  },
+  {
+    "form": "encontramos",
+    "rank": 943,
+    "count": 32310
+  },
+  {
+    "form": "tren",
+    "rank": 944,
+    "count": 32292
+  },
+  {
+    "form": "sale",
+    "rank": 945,
+    "count": 32266
+  },
+  {
+    "form": "matrimonio",
+    "rank": 946,
+    "count": 32217
+  },
+  {
+    "form": "alegro",
+    "rank": 947,
+    "count": 32201
+  },
+  {
+    "form": "contacto",
+    "rank": 948,
+    "count": 32197
+  },
+  {
+    "form": "alma",
+    "rank": 949,
+    "count": 32179
+  },
+  {
+    "form": "dale",
+    "rank": 950,
+    "count": 32173
+  },
+  {
+    "form": "hazlo",
+    "rank": 951,
+    "count": 32120
+  },
+  {
+    "form": "junto",
+    "rank": 952,
+    "count": 32094
+  },
+  {
+    "form": "verdadero",
+    "rank": 953,
+    "count": 32073
+  },
+  {
+    "form": "maravilloso",
+    "rank": 954,
+    "count": 32031
+  },
+  {
+    "form": "tendré",
+    "rank": 955,
+    "count": 32022
+  },
+  {
+    "form": "disculpa",
+    "rank": 956,
+    "count": 31915
+  },
+  {
+    "form": "vine",
+    "rank": 957,
+    "count": 31894
+  },
+  {
+    "form": "permiso",
+    "rank": 958,
+    "count": 31850
+  },
+  {
+    "form": "pies",
+    "rank": 959,
+    "count": 31845
+  },
+  {
+    "form": "tuya",
+    "rank": 960,
+    "count": 31814
+  },
+  {
+    "form": "saberlo",
+    "rank": 961,
+    "count": 31696
+  },
+  {
+    "form": "maestro",
+    "rank": 962,
+    "count": 31675
+  },
+  {
+    "form": "libertad",
+    "rank": 963,
+    "count": 31663
+  },
+  {
+    "form": "encuentra",
+    "rank": 964,
+    "count": 31649
+  },
+  {
+    "form": "miren",
+    "rank": 965,
+    "count": 31613
+  },
+  {
+    "form": "derecha",
+    "rank": 966,
+    "count": 31574
+  },
+  {
+    "form": "tipos",
+    "rank": 967,
+    "count": 31554
+  },
+  {
+    "form": "tendremos",
+    "rank": 968,
+    "count": 31544
+  },
+  {
+    "form": "mirando",
+    "rank": 969,
+    "count": 31479
+  },
+  {
+    "form": "según",
+    "rank": 970,
+    "count": 31453
+  },
+  {
+    "form": "oro",
+    "rank": 971,
+    "count": 31421
+  },
+  {
+    "form": "espacio",
+    "rank": 972,
+    "count": 31358
+  },
+  {
+    "form": "crimen",
+    "rank": 973,
+    "count": 31356
+  },
+  {
+    "form": "ninguno",
+    "rank": 974,
+    "count": 31336
+  },
+  {
+    "form": "baja",
+    "rank": 975,
+    "count": 31329
+  },
+  {
+    "form": "aun",
+    "rank": 976,
+    "count": 31325
+  },
+  {
+    "form": "sorpresa",
+    "rank": 977,
+    "count": 31304
+  },
+  {
+    "form": "podrían",
+    "rank": 978,
+    "count": 31290
+  },
+  {
+    "form": "esperaba",
+    "rank": 979,
+    "count": 31282
+  },
+  {
+    "form": "locura",
+    "rank": 980,
+    "count": 31255
+  },
+  {
+    "form": "rato",
+    "rank": 981,
+    "count": 31245
+  },
+  {
+    "form": "veras",
+    "rank": 982,
+    "count": 31212
+  },
+  {
+    "form": "triste",
+    "rank": 983,
+    "count": 31186
+  },
+  {
+    "form": "segunda",
+    "rank": 984,
+    "count": 31136
+  },
+  {
+    "form": "infierno",
+    "rank": 985,
+    "count": 31081
+  },
+  {
+    "form": "peligro",
+    "rank": 986,
+    "count": 31027
+  },
+  {
+    "form": "anda",
+    "rank": 987,
+    "count": 30963
+  },
+  {
+    "form": "tía",
+    "rank": 988,
+    "count": 30895
+  },
+  {
+    "form": "abuelo",
+    "rank": 989,
+    "count": 30882
+  },
+  {
+    "form": "salud",
+    "rank": 990,
+    "count": 30864
+  },
+  {
+    "form": "señal",
+    "rank": 991,
+    "count": 30809
+  },
+  {
+    "form": "ante",
+    "rank": 992,
+    "count": 30793
+  },
+  {
+    "form": "honor",
+    "rank": 993,
+    "count": 30777
+  },
+  {
+    "form": "mayoría",
+    "rank": 994,
+    "count": 30763
+  },
+  {
+    "form": "llamas",
+    "rank": 995,
+    "count": 30753
+  },
+  {
+    "form": "conocido",
+    "rank": 996,
+    "count": 30734
+  },
+  {
+    "form": "escena",
+    "rank": 997,
+    "count": 30689
+  },
+  {
+    "form": "vieja",
+    "rank": 998,
+    "count": 30673
+  },
+  {
+    "form": "pensado",
+    "rank": 1000,
+    "count": 30624
+  },
+  {
+    "form": "vestido",
+    "rank": 1001,
+    "count": 30597
+  },
+  {
+    "form": "doy",
+    "rank": 1002,
+    "count": 30509
+  },
+  {
+    "form": "consejo",
+    "rank": 1003,
+    "count": 30438
+  },
+  {
+    "form": "iglesia",
+    "rank": 1004,
+    "count": 30418
+  },
+  {
+    "form": "drogas",
+    "rank": 1005,
+    "count": 30402
+  },
+  {
+    "form": "intento",
+    "rank": 1006,
+    "count": 30359
+  },
+  {
+    "form": "víctima",
+    "rank": 1007,
+    "count": 30349
+  },
+  {
+    "form": "departamento",
+    "rank": 1008,
+    "count": 30338
+  },
+  {
+    "form": "luna",
+    "rank": 1010,
+    "count": 30330
+  },
+  {
+    "form": "caballo",
+    "rank": 1011,
+    "count": 30321
+  },
+  {
+    "form": "baile",
+    "rank": 1012,
+    "count": 30313
+  },
+  {
+    "form": "piso",
+    "rank": 1013,
+    "count": 30291
+  },
+  {
+    "form": "hicimos",
+    "rank": 1014,
+    "count": 30257
+  },
+  {
+    "form": "adentro",
+    "rank": 1015,
+    "count": 30218
+  },
+  {
+    "form": "director",
+    "rank": 1016,
+    "count": 30169
+  },
+  {
+    "form": "abre",
+    "rank": 1017,
+    "count": 30153
+  },
+  {
+    "form": "vidas",
+    "rank": 1018,
+    "count": 30061
+  },
+  {
+    "form": "bar",
+    "rank": 1019,
+    "count": 30050
+  },
+  {
+    "form": "lindo",
+    "rank": 1020,
+    "count": 30041
+  },
+  {
+    "form": "pregunto",
+    "rank": 1021,
+    "count": 30015
+  },
+  {
+    "form": "agradable",
+    "rank": 1022,
+    "count": 30004
+  },
+  {
+    "form": "edificio",
+    "rank": 1023,
+    "count": 30003
+  },
+  {
+    "form": "viendo",
+    "rank": 1024,
+    "count": 29991
+  },
+  {
+    "form": "carne",
+    "rank": 1025,
+    "count": 29972
+  },
+  {
+    "form": "inteligente",
+    "rank": 1026,
+    "count": 29897
+  },
+  {
+    "form": "parecía",
+    "rank": 1027,
+    "count": 29866
+  },
+  {
+    "form": "sucedió",
+    "rank": 1028,
+    "count": 29863
+  },
+  {
+    "form": "pone",
+    "rank": 1029,
+    "count": 29833
+  },
+  {
+    "form": "cerebro",
+    "rank": 1030,
+    "count": 29797
+  },
+  {
+    "form": "conocer",
+    "rank": 1031,
+    "count": 29729
+  },
+  {
+    "form": "busca",
+    "rank": 1032,
+    "count": 29723
+  },
+  {
+    "form": "enseguida",
+    "rank": 1033,
+    "count": 29701
+  },
+  {
+    "form": "frío",
+    "rank": 1034,
+    "count": 29696
+  },
+  {
+    "form": "porqué",
+    "rank": 1035,
+    "count": 29660
+  },
+  {
+    "form": "mar",
+    "rank": 1036,
+    "count": 29649
+  },
+  {
+    "form": "hablo",
+    "rank": 1037,
+    "count": 29626
+  },
+  {
+    "form": "listos",
+    "rank": 1038,
+    "count": 29597
+  },
+  {
+    "form": "vienen",
+    "rank": 1039,
+    "count": 29593
+  },
+  {
+    "form": "cocina",
+    "rank": 1040,
+    "count": 29586
+  },
+  {
+    "form": "izquierda",
+    "rank": 1041,
+    "count": 29564
+  },
+  {
+    "form": "deje",
+    "rank": 1042,
+    "count": 29549
+  },
+  {
+    "form": "trabaja",
+    "rank": 1043,
+    "count": 29529
+  },
+  {
+    "form": "cargo",
+    "rank": 1044,
+    "count": 29443
+  },
+  {
+    "form": "energía",
+    "rank": 1045,
+    "count": 29422
+  },
+  {
+    "form": "linda",
+    "rank": 1046,
+    "count": 29337
+  },
+  {
+    "form": "daré",
+    "rank": 1047,
+    "count": 29314
+  },
+  {
+    "form": "simple",
+    "rank": 1048,
+    "count": 29302
+  },
+  {
+    "form": "finalmente",
+    "rank": 1049,
+    "count": 29300
+  },
+  {
+    "form": "duda",
+    "rank": 1050,
+    "count": 29261
+  },
+  {
+    "form": "cerveza",
+    "rank": 1051,
+    "count": 29193
+  },
+  {
+    "form": "beber",
+    "rank": 1052,
+    "count": 29186
+  },
+  {
+    "form": "regresar",
+    "rank": 1053,
+    "count": 29173
+  },
+  {
+    "form": "hermoso",
+    "rank": 1054,
+    "count": 29156
+  },
+  {
+    "form": "segundos",
+    "rank": 1055,
+    "count": 29150
+  },
+  {
+    "form": "ocurrió",
+    "rank": 1056,
+    "count": 29142
+  },
+  {
+    "form": "ayudarte",
+    "rank": 1057,
+    "count": 29138
+  },
+  {
+    "form": "corte",
+    "rank": 1058,
+    "count": 29078
+  },
+  {
+    "form": "puso",
+    "rank": 1059,
+    "count": 29058
+  },
+  {
+    "form": "puedas",
+    "rank": 1060,
+    "count": 29042
+  },
+  {
+    "form": "partido",
+    "rank": 1061,
+    "count": 29032
+  },
+  {
+    "form": "creía",
+    "rank": 1062,
+    "count": 29030
+  },
+  {
+    "form": "llega",
+    "rank": 1064,
+    "count": 29024
+  },
+  {
+    "form": "misión",
+    "rank": 1065,
+    "count": 28989
+  },
+  {
+    "form": "sabías",
+    "rank": 1066,
+    "count": 28966
+  },
+  {
+    "form": "entender",
+    "rank": 1067,
+    "count": 28931
+  },
+  {
+    "form": "opinión",
+    "rank": 1068,
+    "count": 28921
+  },
+  {
+    "form": "cambiado",
+    "rank": 1069,
+    "count": 28829
+  },
+  {
+    "form": "mirar",
+    "rank": 1070,
+    "count": 28809
+  },
+  {
+    "form": "trae",
+    "rank": 1071,
+    "count": 28766
+  },
+  {
+    "form": "ése",
+    "rank": 1072,
+    "count": 28689
+  },
+  {
+    "form": "harás",
+    "rank": 1073,
+    "count": 28670
+  },
+  {
+    "form": "tendría",
+    "rank": 1074,
+    "count": 28655
+  },
+  {
+    "form": "apenas",
+    "rank": 1075,
+    "count": 28645
+  },
+  {
+    "form": "veré",
+    "rank": 1076,
+    "count": 28633
+  },
+  {
+    "form": "sacar",
+    "rank": 1077,
+    "count": 28624
+  },
+  {
+    "form": "temprano",
+    "rank": 1079,
+    "count": 28527
+  },
+  {
+    "form": "estuviera",
+    "rank": 1080,
+    "count": 28523
+  },
+  {
+    "form": "bonita",
+    "rank": 1081,
+    "count": 28510
+  },
+  {
+    "form": "creen",
+    "rank": 1082,
+    "count": 28476
+  },
+  {
+    "form": "compañero",
+    "rank": 1083,
+    "count": 28390
+  },
+  {
+    "form": "perra",
+    "rank": 1084,
+    "count": 28388
+  },
+  {
+    "form": "causa",
+    "rank": 1085,
+    "count": 28360
+  },
+  {
+    "form": "oír",
+    "rank": 1086,
+    "count": 28344
+  },
+  {
+    "form": "cenar",
+    "rank": 1087,
+    "count": 28331
+  },
+  {
+    "form": "caliente",
+    "rank": 1088,
+    "count": 28331
+  },
+  {
+    "form": "cuántos",
+    "rank": 1089,
+    "count": 28316
+  },
+  {
+    "form": "existe",
+    "rank": 1090,
+    "count": 28274
+  },
+  {
+    "form": "vuelva",
+    "rank": 1091,
+    "count": 28267
+  },
+  {
+    "form": "verás",
+    "rank": 1092,
+    "count": 28230
+  },
+  {
+    "form": "base",
+    "rank": 1093,
+    "count": 28188
+  },
+  {
+    "form": "público",
+    "rank": 1094,
+    "count": 28182
+  },
+  {
+    "form": "prisión",
+    "rank": 1095,
+    "count": 28153
+  },
+  {
+    "form": "tema",
+    "rank": 1096,
+    "count": 28030
+  },
+  {
+    "form": "trasero",
+    "rank": 1097,
+    "count": 27940
+  },
+  {
+    "form": "hablado",
+    "rank": 1098,
+    "count": 27924
+  },
+  {
+    "form": "encontró",
+    "rank": 1099,
+    "count": 27902
+  },
+  {
+    "form": "sargento",
+    "rank": 1100,
+    "count": 27899
+  },
+  {
+    "form": "apuesto",
+    "rank": 1101,
+    "count": 27864
+  },
+  {
+    "form": "cliente",
+    "rank": 1102,
+    "count": 27848
+  },
+  {
+    "form": "hablamos",
+    "rank": 1103,
+    "count": 27825
+  },
+  {
+    "form": "coronel",
+    "rank": 1104,
+    "count": 27763
+  },
+  {
+    "form": "solía",
+    "rank": 1105,
+    "count": 27728
+  },
+  {
+    "form": "llevó",
+    "rank": 1106,
+    "count": 27701
+  },
+  {
+    "form": "encuentro",
+    "rank": 1107,
+    "count": 27687
+  },
+  {
+    "form": "banco",
+    "rank": 1108,
+    "count": 27652
+  },
+  {
+    "form": "quise",
+    "rank": 1109,
+    "count": 27641
+  },
+  {
+    "form": "destino",
+    "rank": 1110,
+    "count": 27612
+  },
+  {
+    "form": "norte",
+    "rank": 1111,
+    "count": 27604
+  },
+  {
+    "form": "san",
+    "rank": 1112,
+    "count": 27575
+  },
+  {
+    "form": "llave",
+    "rank": 1113,
+    "count": 27521
+  },
+  {
+    "form": "excepto",
+    "rank": 1115,
+    "count": 27506
+  },
+  {
+    "form": "irse",
+    "rank": 1116,
+    "count": 27500
+  },
+  {
+    "form": "pelea",
+    "rank": 1118,
+    "count": 27478
+  },
+  {
+    "form": "salvar",
+    "rank": 1119,
+    "count": 27297
+  },
+  {
+    "form": "ventana",
+    "rank": 1120,
+    "count": 27295
+  },
+  {
+    "form": "zona",
+    "rank": 1121,
+    "count": 27292
+  },
+  {
+    "form": "reina",
+    "rank": 1122,
+    "count": 27240
+  },
+  {
+    "form": "té",
+    "rank": 1123,
+    "count": 27191
+  },
+  {
+    "form": "vienes",
+    "rank": 1124,
+    "count": 27146
+  },
+  {
+    "form": "posición",
+    "rank": 1125,
+    "count": 27067
+  },
+  {
+    "form": "excelente",
+    "rank": 1126,
+    "count": 26984
+  },
+  {
+    "form": "peligroso",
+    "rank": 1127,
+    "count": 26980
+  },
+  {
+    "form": "formas",
+    "rank": 1128,
+    "count": 26962
+  },
+  {
+    "form": "necesitan",
+    "rank": 1130,
+    "count": 26932
+  },
+  {
+    "form": "equivocado",
+    "rank": 1131,
+    "count": 26895
+  },
+  {
+    "form": "veamos",
+    "rank": 1133,
+    "count": 26880
+  },
+  {
+    "form": "juicio",
+    "rank": 1134,
+    "count": 26840
+  },
+  {
+    "form": "viva",
+    "rank": 1135,
+    "count": 26780
+  },
+  {
+    "form": "escúchame",
+    "rank": 1136,
+    "count": 26747
+  },
+  {
+    "form": "especie",
+    "rank": 1137,
+    "count": 26721
+  },
+  {
+    "form": "espalda",
+    "rank": 1138,
+    "count": 26714
+  },
+  {
+    "form": "planeta",
+    "rank": 1139,
+    "count": 26682
+  },
+  {
+    "form": "radio",
+    "rank": 1140,
+    "count": 26670
+  },
+  {
+    "form": "podamos",
+    "rank": 1141,
+    "count": 26649
+  },
+  {
+    "form": "ejemplo",
+    "rank": 1142,
+    "count": 26635
+  },
+  {
+    "form": "diferencia",
+    "rank": 1143,
+    "count": 26573
+  },
+  {
+    "form": "últimos",
+    "rank": 1144,
+    "count": 26491
+  },
+  {
+    "form": "irnos",
+    "rank": 1145,
+    "count": 26471
+  },
+  {
+    "form": "éxito",
+    "rank": 1146,
+    "count": 26411
+  },
+  {
+    "form": "teníamos",
+    "rank": 1147,
+    "count": 26386
+  },
+  {
+    "form": "volveré",
+    "rank": 1148,
+    "count": 26339
+  },
+  {
+    "form": "humano",
+    "rank": 1149,
+    "count": 26323
+  },
+  {
+    "form": "pedir",
+    "rank": 1150,
+    "count": 26310
+  },
+  {
+    "form": "hogar",
+    "rank": 1151,
+    "count": 26297
+  },
+  {
+    "form": "calma",
+    "rank": 1153,
+    "count": 26252
+  },
+  {
+    "form": "habían",
+    "rank": 1154,
+    "count": 26211
+  },
+  {
+    "form": "regreso",
+    "rank": 1155,
+    "count": 26162
+  },
+  {
+    "form": "fondo",
+    "rank": 1156,
+    "count": 26160
+  },
+  {
+    "form": "modos",
+    "rank": 1157,
+    "count": 26065
+  },
+  {
+    "form": "leer",
+    "rank": 1158,
+    "count": 26065
+  },
+  {
+    "form": "iremos",
+    "rank": 1159,
+    "count": 26032
+  },
+  {
+    "form": "tenían",
+    "rank": 1160,
+    "count": 25900
+  },
+  {
+    "form": "parar",
+    "rank": 1162,
+    "count": 25856
+  },
+  {
+    "form": "verme",
+    "rank": 1163,
+    "count": 25836
+  },
+  {
+    "form": "lleno",
+    "rank": 1164,
+    "count": 25799
+  },
+  {
+    "form": "dejé",
+    "rank": 1165,
+    "count": 25792
+  },
+  {
+    "form": "enfermo",
+    "rank": 1166,
+    "count": 25776
+  },
+  {
+    "form": "seré",
+    "rank": 1167,
+    "count": 25741
+  },
+  {
+    "form": "debajo",
+    "rank": 1168,
+    "count": 25739
+  },
+  {
+    "form": "respecto",
+    "rank": 1169,
+    "count": 25709
+  },
+  {
+    "form": "miles",
+    "rank": 1171,
+    "count": 25689
+  },
+  {
+    "form": "escribir",
+    "rank": 1172,
+    "count": 25666
+  },
+  {
+    "form": "respeto",
+    "rank": 1173,
+    "count": 25605
+  },
+  {
+    "form": "sueños",
+    "rank": 1174,
+    "count": 25573
+  },
+  {
+    "form": "joder",
+    "rank": 1175,
+    "count": 25552
+  },
+  {
+    "form": "estrella",
+    "rank": 1176,
+    "count": 25547
+  },
+  {
+    "form": "unidos",
+    "rank": 1177,
+    "count": 25514
+  },
+  {
+    "form": "pista",
+    "rank": 1178,
+    "count": 25502
+  },
+  {
+    "form": "zapatos",
+    "rank": 1179,
+    "count": 25346
+  },
+  {
+    "form": "pidió",
+    "rank": 1180,
+    "count": 25342
+  },
+  {
+    "form": "darme",
+    "rank": 1181,
+    "count": 25274
+  },
+  {
+    "form": "órdenes",
+    "rank": 1182,
+    "count": 25246
+  },
+  {
+    "form": "estación",
+    "rank": 1183,
+    "count": 25202
+  },
+  {
+    "form": "ocupado",
+    "rank": 1184,
+    "count": 25192
+  },
+  {
+    "form": "veremos",
+    "rank": 1185,
+    "count": 25145
+  },
+  {
+    "form": "corre",
+    "rank": 1186,
+    "count": 25125
+  },
+  {
+    "form": "dejes",
+    "rank": 1187,
+    "count": 25123
+  },
+  {
+    "form": "nena",
+    "rank": 1188,
+    "count": 25103
+  },
+  {
+    "form": "alta",
+    "rank": 1189,
+    "count": 25054
+  },
+  {
+    "form": "darte",
+    "rank": 1190,
+    "count": 25034
+  },
+  {
+    "form": "debido",
+    "rank": 1191,
+    "count": 24958
+  },
+  {
+    "form": "salida",
+    "rank": 1192,
+    "count": 24816
+  },
+  {
+    "form": "hacerte",
+    "rank": 1193,
+    "count": 24815
+  },
+  {
+    "form": "experiencia",
+    "rank": 1194,
+    "count": 24791
+  },
+  {
+    "form": "bailar",
+    "rank": 1195,
+    "count": 24777
+  },
+  {
+    "form": "duele",
+    "rank": 1197,
+    "count": 24758
+  },
+  {
+    "form": "necesitaba",
+    "rank": 1198,
+    "count": 24733
+  },
+  {
+    "form": "arte",
+    "rank": 1200,
+    "count": 24717
+  },
+  {
+    "form": "vistazo",
+    "rank": 1201,
+    "count": 24709
+  },
+  {
+    "form": "parecer",
+    "rank": 1202,
+    "count": 24690
+  },
+  {
+    "form": "diablo",
+    "rank": 1203,
+    "count": 24681
+  },
+  {
+    "form": "podido",
+    "rank": 1204,
+    "count": 24680
+  },
+  {
+    "form": "sur",
+    "rank": 1205,
+    "count": 24676
+  },
+  {
+    "form": "nivel",
+    "rank": 1206,
+    "count": 24639
+  },
+  {
+    "form": "juez",
+    "rank": 1207,
+    "count": 24624
+  },
+  {
+    "form": "lee",
+    "rank": 1208,
+    "count": 24600
+  },
+  {
+    "form": "decirlo",
+    "rank": 1209,
+    "count": 24596
+  },
+  {
+    "form": "paciente",
+    "rank": 1210,
+    "count": 24587
+  },
+  {
+    "form": "oí",
+    "rank": 1211,
+    "count": 24582
+  },
+  {
+    "form": "hayas",
+    "rank": 1212,
+    "count": 24555
+  },
+  {
+    "form": "bolsa",
+    "rank": 1213,
+    "count": 24540
+  },
+  {
+    "form": "color",
+    "rank": 1214,
+    "count": 24532
+  },
+  {
+    "form": "jugando",
+    "rank": 1215,
+    "count": 24532
+  },
+  {
+    "form": "hermanos",
+    "rank": 1216,
+    "count": 24518
+  },
+  {
+    "form": "comandante",
+    "rank": 1217,
+    "count": 24508
+  },
+  {
+    "form": "tratar",
+    "rank": 1218,
+    "count": 24471
+  },
+  {
+    "form": "banda",
+    "rank": 1219,
+    "count": 24471
+  },
+  {
+    "form": "llevas",
+    "rank": 1220,
+    "count": 24416
+  },
+  {
+    "form": "próximo",
+    "rank": 1221,
+    "count": 24410
+  },
+  {
+    "form": "libros",
+    "rank": 1222,
+    "count": 24390
+  },
+  {
+    "form": "azul",
+    "rank": 1223,
+    "count": 24386
+  },
+  {
+    "form": "sigues",
+    "rank": 1224,
+    "count": 24360
+  },
+  {
+    "form": "ojo",
+    "rank": 1225,
+    "count": 24324
+  },
+  {
+    "form": "confiar",
+    "rank": 1227,
+    "count": 24303
+  },
+  {
+    "form": "estarás",
+    "rank": 1228,
+    "count": 24299
+  },
+  {
+    "form": "santo",
+    "rank": 1229,
+    "count": 24280
+  },
+  {
+    "form": "sepa",
+    "rank": 1230,
+    "count": 24276
+  },
+  {
+    "form": "volvió",
+    "rank": 1231,
+    "count": 24269
+  },
+  {
+    "form": "tuvimos",
+    "rank": 1232,
+    "count": 24256
+  },
+  {
+    "form": "aprender",
+    "rank": 1233,
+    "count": 24237
+  },
+  {
+    "form": "completo",
+    "rank": 1234,
+    "count": 24228
+  },
+  {
+    "form": "precio",
+    "rank": 1235,
+    "count": 24218
+  },
+  {
+    "form": "tocar",
+    "rank": 1236,
+    "count": 24202
+  },
+  {
+    "form": "obra",
+    "rank": 1237,
+    "count": 24201
+  },
+  {
+    "form": "diferentes",
+    "rank": 1238,
+    "count": 24196
+  },
+  {
+    "form": "verla",
+    "rank": 1239,
+    "count": 24195
+  },
+  {
+    "form": "bob",
+    "rank": 1240,
+    "count": 24161
+  },
+  {
+    "form": "habéis",
+    "rank": 1242,
+    "count": 24027
+  },
+  {
+    "form": "acción",
+    "rank": 1243,
+    "count": 23977
+  },
+  {
+    "form": "molesta",
+    "rank": 1245,
+    "count": 23942
+  },
+  {
+    "form": "culpable",
+    "rank": 1246,
+    "count": 23933
+  },
+  {
+    "form": "serán",
+    "rank": 1247,
+    "count": 23913
+  },
+  {
+    "form": "reglas",
+    "rank": 1248,
+    "count": 23906
+  },
+  {
+    "form": "cuestión",
+    "rank": 1249,
+    "count": 23894
+  },
+  {
+    "form": "río",
+    "rank": 1250,
+    "count": 23889
+  },
+  {
+    "form": "bienvenido",
+    "rank": 1251,
+    "count": 23887
+  },
+  {
+    "form": "ganas",
+    "rank": 1252,
+    "count": 23861
+  },
+  {
+    "form": "interior",
+    "rank": 1253,
+    "count": 23850
+  },
+  {
+    "form": "irte",
+    "rank": 1254,
+    "count": 23817
+  },
+  {
+    "form": "ojalá",
+    "rank": 1255,
+    "count": 23794
+  },
+  {
+    "form": "informe",
+    "rank": 1256,
+    "count": 23716
+  },
+  {
+    "form": "cielos",
+    "rank": 1257,
+    "count": 23688
+  },
+  {
+    "form": "matado",
+    "rank": 1258,
+    "count": 23668
+  },
+  {
+    "form": "teniendo",
+    "rank": 1259,
+    "count": 23662
+  },
+  {
+    "form": "apartamento",
+    "rank": 1260,
+    "count": 23653
+  },
+  {
+    "form": "llamaré",
+    "rank": 1261,
+    "count": 23622
+  },
+  {
+    "form": "alegra",
+    "rank": 1262,
+    "count": 23617
+  },
+  {
+    "form": "esperanza",
+    "rank": 1263,
+    "count": 23610
+  },
+  {
+    "form": "vea",
+    "rank": 1264,
+    "count": 23542
+  },
+  {
+    "form": "pistola",
+    "rank": 1265,
+    "count": 23529
+  },
+  {
+    "form": "vuelo",
+    "rank": 1266,
+    "count": 23459
+  },
+  {
+    "form": "empezó",
+    "rank": 1267,
+    "count": 23456
+  },
+  {
+    "form": "bomba",
+    "rank": 1268,
+    "count": 23422
+  },
+  {
+    "form": "contar",
+    "rank": 1269,
+    "count": 23421
+  },
+  {
+    "form": "vuelvo",
+    "rank": 1270,
+    "count": 23414
+  },
+  {
+    "form": "abrir",
+    "rank": 1271,
+    "count": 23411
+  },
+  {
+    "form": "tomó",
+    "rank": 1272,
+    "count": 23390
+  },
+  {
+    "form": "sigo",
+    "rank": 1273,
+    "count": 23388
+  },
+  {
+    "form": "empieza",
+    "rank": 1274,
+    "count": 23380
+  },
+  {
+    "form": "acabado",
+    "rank": 1275,
+    "count": 23379
+  },
+  {
+    "form": "quedarme",
+    "rank": 1276,
+    "count": 23361
+  },
+  {
+    "form": "nueve",
+    "rank": 1277,
+    "count": 23344
+  },
+  {
+    "form": "tony",
+    "rank": 1278,
+    "count": 23343
+  },
+  {
+    "form": "cartas",
+    "rank": 1279,
+    "count": 23336
+  },
+  {
+    "form": "vayan",
+    "rank": 1280,
+    "count": 23324
+  },
+  {
+    "form": "definitivamente",
+    "rank": 1281,
+    "count": 23271
+  },
+  {
+    "form": "aquel",
+    "rank": 1282,
+    "count": 23243
+  },
+  {
+    "form": "probar",
+    "rank": 1283,
+    "count": 23240
+  },
+  {
+    "form": "golpe",
+    "rank": 1284,
+    "count": 23227
+  },
+  {
+    "form": "estilo",
+    "rank": 1285,
+    "count": 23220
+  },
+  {
+    "form": "principal",
+    "rank": 1286,
+    "count": 23196
+  },
+  {
+    "form": "estáis",
+    "rank": 1287,
+    "count": 23165
+  },
+  {
+    "form": "hacerle",
+    "rank": 1288,
+    "count": 23096
+  },
+  {
+    "form": "bromeando",
+    "rank": 1289,
+    "count": 23094
+  },
+  {
+    "form": "común",
+    "rank": 1290,
+    "count": 23092
+  },
+  {
+    "form": "preocupa",
+    "rank": 1291,
+    "count": 23078
+  },
+  {
+    "form": "marcha",
+    "rank": 1292,
+    "count": 23074
+  },
+  {
+    "form": "perdona",
+    "rank": 1293,
+    "count": 23058
+  },
+  {
+    "form": "pareces",
+    "rank": 1295,
+    "count": 23032
+  },
+  {
+    "form": "rojo",
+    "rank": 1296,
+    "count": 23028
+  },
+  {
+    "form": "llaman",
+    "rank": 1298,
+    "count": 23017
+  },
+  {
+    "form": "estaremos",
+    "rank": 1299,
+    "count": 22999
+  },
+  {
+    "form": "traer",
+    "rank": 1300,
+    "count": 22995
+  },
+  {
+    "form": "quedar",
+    "rank": 1301,
+    "count": 22978
+  },
+  {
+    "form": "estados",
+    "rank": 1302,
+    "count": 22953
+  },
+  {
+    "form": "nota",
+    "rank": 1303,
+    "count": 22935
+  },
+  {
+    "form": "humanos",
+    "rank": 1304,
+    "count": 22925
+  },
+  {
+    "form": "valor",
+    "rank": 1305,
+    "count": 22915
+  },
+  {
+    "form": "verano",
+    "rank": 1306,
+    "count": 22881
+  },
+  {
+    "form": "doble",
+    "rank": 1307,
+    "count": 22805
+  },
+  {
+    "form": "cuello",
+    "rank": 1308,
+    "count": 22785
+  },
+  {
+    "form": "conocí",
+    "rank": 1309,
+    "count": 22785
+  },
+  {
+    "form": "suyo",
+    "rank": 1310,
+    "count": 22746
+  },
+  {
+    "form": "animales",
+    "rank": 1311,
+    "count": 22732
+  },
+  {
+    "form": "debía",
+    "rank": 1312,
+    "count": 22694
+  },
+  {
+    "form": "repente",
+    "rank": 1313,
+    "count": 22684
+  },
+  {
+    "form": "entrada",
+    "rank": 1314,
+    "count": 22678
+  },
+  {
+    "form": "flores",
+    "rank": 1315,
+    "count": 22632
+  },
+  {
+    "form": "guardia",
+    "rank": 1316,
+    "count": 22629
+  },
+  {
+    "form": "tome",
+    "rank": 1317,
+    "count": 22626
+  },
+  {
+    "form": "ama",
+    "rank": 1318,
+    "count": 22623
+  },
+  {
+    "form": "tuviera",
+    "rank": 1319,
+    "count": 22609
+  },
+  {
+    "form": "pareja",
+    "rank": 1320,
+    "count": 22527
+  },
+  {
+    "form": "preparado",
+    "rank": 1321,
+    "count": 22512
+  },
+  {
+    "form": "irá",
+    "rank": 1322,
+    "count": 22492
+  },
+  {
+    "form": "tiempos",
+    "rank": 1323,
+    "count": 22486
+  },
+  {
+    "form": "acaso",
+    "rank": 1324,
+    "count": 22468
+  },
+  {
+    "form": "serás",
+    "rank": 1325,
+    "count": 22438
+  },
+  {
+    "form": "isla",
+    "rank": 1326,
+    "count": 22438
+  },
+  {
+    "form": "correr",
+    "rank": 1327,
+    "count": 22412
+  },
+  {
+    "form": "fantástico",
+    "rank": 1328,
+    "count": 22382
+  },
+  {
+    "form": "tarjeta",
+    "rank": 1329,
+    "count": 22380
+  },
+  {
+    "form": "piel",
+    "rank": 1331,
+    "count": 22370
+  },
+  {
+    "form": "usa",
+    "rank": 1332,
+    "count": 22366
+  },
+  {
+    "form": "perdí",
+    "rank": 1333,
+    "count": 22365
+  },
+  {
+    "form": "hagan",
+    "rank": 1334,
+    "count": 22360
+  },
+  {
+    "form": "gay",
+    "rank": 1335,
+    "count": 22316
+  },
+  {
+    "form": "ayudarme",
+    "rank": 1336,
+    "count": 22295
+  },
+  {
+    "form": "objetivo",
+    "rank": 1337,
+    "count": 22271
+  },
+  {
+    "form": "jóvenes",
+    "rank": 1338,
+    "count": 22256
+  },
+  {
+    "form": "dejaré",
+    "rank": 1339,
+    "count": 22245
+  },
+  {
+    "form": "haberlo",
+    "rank": 1340,
+    "count": 22239
+  },
+  {
+    "form": "máquina",
+    "rank": 1341,
+    "count": 22227
+  },
+  {
+    "form": "llegue",
+    "rank": 1342,
+    "count": 22142
+  },
+  {
+    "form": "cierra",
+    "rank": 1344,
+    "count": 22038
+  },
+  {
+    "form": "dejo",
+    "rank": 1345,
+    "count": 22012
+  },
+  {
+    "form": "enemigo",
+    "rank": 1346,
+    "count": 21999
+  },
+  {
+    "form": "exacto",
+    "rank": 1347,
+    "count": 21978
+  },
+  {
+    "form": "imbécil",
+    "rank": 1348,
+    "count": 21976
+  },
+  {
+    "form": "evitar",
+    "rank": 1349,
+    "count": 21974
+  },
+  {
+    "form": "obviamente",
+    "rank": 1350,
+    "count": 21969
+  },
+  {
+    "form": "luces",
+    "rank": 1351,
+    "count": 21963
+  },
+  {
+    "form": "mentira",
+    "rank": 1352,
+    "count": 21962
+  },
+  {
+    "form": "dando",
+    "rank": 1353,
+    "count": 21960
+  },
+  {
+    "form": "larga",
+    "rank": 1354,
+    "count": 21938
+  },
+  {
+    "form": "intentar",
+    "rank": 1355,
+    "count": 21930
+  },
+  {
+    "form": "nuevos",
+    "rank": 1356,
+    "count": 21879
+  },
+  {
+    "form": "déjalo",
+    "rank": 1357,
+    "count": 21800
+  },
+  {
+    "form": "calor",
+    "rank": 1358,
+    "count": 21799
+  },
+  {
+    "form": "refiero",
+    "rank": 1359,
+    "count": 21798
+  },
+  {
+    "form": "entiende",
+    "rank": 1360,
+    "count": 21764
+  },
+  {
+    "form": "traído",
+    "rank": 1361,
+    "count": 21761
+  },
+  {
+    "form": "brazo",
+    "rank": 1362,
+    "count": 21750
+  },
+  {
+    "form": "fuimos",
+    "rank": 1363,
+    "count": 21742
+  },
+  {
+    "form": "escuché",
+    "rank": 1364,
+    "count": 21741
+  },
+  {
+    "form": "intenta",
+    "rank": 1365,
+    "count": 21685
+  },
+  {
+    "form": "blanca",
+    "rank": 1366,
+    "count": 21678
+  },
+  {
+    "form": "llena",
+    "rank": 1367,
+    "count": 21637
+  },
+  {
+    "form": "rico",
+    "rank": 1368,
+    "count": 21625
+  },
+  {
+    "form": "pido",
+    "rank": 1369,
+    "count": 21598
+  },
+  {
+    "form": "pedido",
+    "rank": 1370,
+    "count": 21585
+  },
+  {
+    "form": "absolutamente",
+    "rank": 1371,
+    "count": 21548
+  },
+  {
+    "form": "despierta",
+    "rank": 1372,
+    "count": 21545
+  },
+  {
+    "form": "piernas",
+    "rank": 1374,
+    "count": 21499
+  },
+  {
+    "form": "hacerme",
+    "rank": 1375,
+    "count": 21459
+  },
+  {
+    "form": "vos",
+    "rank": 1376,
+    "count": 21457
+  },
+  {
+    "form": "justicia",
+    "rank": 1377,
+    "count": 21401
+  },
+  {
+    "form": "opción",
+    "rank": 1378,
+    "count": 21392
+  },
+  {
+    "form": "escapar",
+    "rank": 1380,
+    "count": 21369
+  },
+  {
+    "form": "vacaciones",
+    "rank": 1381,
+    "count": 21294
+  },
+  {
+    "form": "movimiento",
+    "rank": 1382,
+    "count": 21277
+  },
+  {
+    "form": "recordar",
+    "rank": 1383,
+    "count": 21276
+  },
+  {
+    "form": "tomado",
+    "rank": 1384,
+    "count": 21270
+  },
+  {
+    "form": "pantalones",
+    "rank": 1385,
+    "count": 21239
+  },
+  {
+    "form": "salga",
+    "rank": 1386,
+    "count": 21231
+  },
+  {
+    "form": "batalla",
+    "rank": 1388,
+    "count": 21208
+  },
+  {
+    "form": "señores",
+    "rank": 1389,
+    "count": 21166
+  },
+  {
+    "form": "majestad",
+    "rank": 1390,
+    "count": 21140
+  },
+  {
+    "form": "parís",
+    "rank": 1391,
+    "count": 21128
+  },
+  {
+    "form": "ganado",
+    "rank": 1393,
+    "count": 21102
+  },
+  {
+    "form": "usando",
+    "rank": 1394,
+    "count": 21100
+  },
+  {
+    "form": "habías",
+    "rank": 1395,
+    "count": 21094
+  },
+  {
+    "form": "inocente",
+    "rank": 1396,
+    "count": 21094
+  },
+  {
+    "form": "planes",
+    "rank": 1397,
+    "count": 21085
+  },
+  {
+    "form": "visita",
+    "rank": 1399,
+    "count": 21043
+  },
+  {
+    "form": "quedan",
+    "rank": 1400,
+    "count": 21038
+  },
+  {
+    "form": "brillante",
+    "rank": 1401,
+    "count": 21035
+  },
+  {
+    "form": "cine",
+    "rank": 1402,
+    "count": 21030
+  },
+  {
+    "form": "pesar",
+    "rank": 1403,
+    "count": 21023
+  },
+  {
+    "form": "especialmente",
+    "rank": 1404,
+    "count": 21012
+  },
+  {
+    "form": "defensa",
+    "rank": 1405,
+    "count": 20987
+  },
+  {
+    "form": "absoluto",
+    "rank": 1406,
+    "count": 20978
+  },
+  {
+    "form": "mismos",
+    "rank": 1407,
+    "count": 20974
+  },
+  {
+    "form": "nombres",
+    "rank": 1408,
+    "count": 20954
+  },
+  {
+    "form": "bosque",
+    "rank": 1409,
+    "count": 20944
+  },
+  {
+    "form": "toca",
+    "rank": 1410,
+    "count": 20885
+  },
+  {
+    "form": "embarazada",
+    "rank": 1411,
+    "count": 20860
+  },
+  {
+    "form": "olvidado",
+    "rank": 1412,
+    "count": 20811
+  },
+  {
+    "form": "estudio",
+    "rank": 1413,
+    "count": 20740
+  },
+  {
+    "form": "terminó",
+    "rank": 1414,
+    "count": 20731
+  },
+  {
+    "form": "presión",
+    "rank": 1415,
+    "count": 20730
+  },
+  {
+    "form": "resulta",
+    "rank": 1416,
+    "count": 20703
+  },
+  {
+    "form": "parecen",
+    "rank": 1417,
+    "count": 20664
+  },
+  {
+    "form": "estupendo",
+    "rank": 1418,
+    "count": 20645
+  },
+  {
+    "form": "deberían",
+    "rank": 1419,
+    "count": 20616
+  },
+  {
+    "form": "perros",
+    "rank": 1420,
+    "count": 20606
+  },
+  {
+    "form": "motivo",
+    "rank": 1421,
+    "count": 20563
+  },
+  {
+    "form": "esperen",
+    "rank": 1422,
+    "count": 20535
+  },
+  {
+    "form": "estuviste",
+    "rank": 1423,
+    "count": 20522
+  },
+  {
+    "form": "suya",
+    "rank": 1424,
+    "count": 20517
+  },
+  {
+    "form": "llaves",
+    "rank": 1425,
+    "count": 20489
+  },
+  {
+    "form": "inmediatamente",
+    "rank": 1427,
+    "count": 20465
+  },
+  {
+    "form": "salido",
+    "rank": 1428,
+    "count": 20461
+  },
+  {
+    "form": "depende",
+    "rank": 1429,
+    "count": 20447
+  },
+  {
+    "form": "tomando",
+    "rank": 1430,
+    "count": 20433
+  },
+  {
+    "form": "espíritu",
+    "rank": 1431,
+    "count": 20426
+  },
+  {
+    "form": "testigo",
+    "rank": 1432,
+    "count": 20418
+  },
+  {
+    "form": "vuestra",
+    "rank": 1433,
+    "count": 20382
+  },
+  {
+    "form": "sentimientos",
+    "rank": 1434,
+    "count": 20354
+  },
+  {
+    "form": "quedarse",
+    "rank": 1435,
+    "count": 20346
+  },
+  {
+    "form": "ridículo",
+    "rank": 1436,
+    "count": 20342
+  },
+  {
+    "form": "dieron",
+    "rank": 1437,
+    "count": 20328
+  },
+  {
+    "form": "metros",
+    "rank": 1438,
+    "count": 20316
+  },
+  {
+    "form": "laboratorio",
+    "rank": 1439,
+    "count": 20305
+  },
+  {
+    "form": "casado",
+    "rank": 1440,
+    "count": 20297
+  },
+  {
+    "form": "confianza",
+    "rank": 1441,
+    "count": 20284
+  },
+  {
+    "form": "clientes",
+    "rank": 1442,
+    "count": 20264
+  },
+  {
+    "form": "come",
+    "rank": 1443,
+    "count": 20258
+  },
+  {
+    "form": "interesa",
+    "rank": 1444,
+    "count": 20236
+  },
+  {
+    "form": "damas",
+    "rank": 1446,
+    "count": 20218
+  },
+  {
+    "form": "solamente",
+    "rank": 1447,
+    "count": 20211
+  },
+  {
+    "form": "partir",
+    "rank": 1448,
+    "count": 20202
+  },
+  {
+    "form": "inglés",
+    "rank": 1449,
+    "count": 20195
+  },
+  {
+    "form": "acabar",
+    "rank": 1450,
+    "count": 20192
+  },
+  {
+    "form": "soldados",
+    "rank": 1451,
+    "count": 20184
+  },
+  {
+    "form": "beso",
+    "rank": 1452,
+    "count": 20183
+  },
+  {
+    "form": "podrá",
+    "rank": 1453,
+    "count": 20163
+  },
+  {
+    "form": "ayúdame",
+    "rank": 1454,
+    "count": 20126
+  },
+  {
+    "form": "menudo",
+    "rank": 1455,
+    "count": 20119
+  },
+  {
+    "form": "estrellas",
+    "rank": 1456,
+    "count": 20112
+  },
+  {
+    "form": "trago",
+    "rank": 1457,
+    "count": 20096
+  },
+  {
+    "form": "operación",
+    "rank": 1458,
+    "count": 20089
+  },
+  {
+    "form": "ésa",
+    "rank": 1459,
+    "count": 20089
+  },
+  {
+    "form": "fe",
+    "rank": 1460,
+    "count": 20089
+  },
+  {
+    "form": "cansado",
+    "rank": 1461,
+    "count": 20053
+  },
+  {
+    "form": "cuántas",
+    "rank": 1462,
+    "count": 20037
+  },
+  {
+    "form": "encantaría",
+    "rank": 1463,
+    "count": 20035
+  },
+  {
+    "form": "noticia",
+    "rank": 1464,
+    "count": 20031
+  },
+  {
+    "form": "propósito",
+    "rank": 1465,
+    "count": 19994
+  },
+  {
+    "form": "elección",
+    "rank": 1466,
+    "count": 19978
+  },
+  {
+    "form": "santa",
+    "rank": 1467,
+    "count": 19977
+  },
+  {
+    "form": "brazos",
+    "rank": 1468,
+    "count": 19977
+  },
+  {
+    "form": "dejas",
+    "rank": 1469,
+    "count": 19965
+  },
+  {
+    "form": "enorme",
+    "rank": 1470,
+    "count": 19937
+  },
+  {
+    "form": "llevaré",
+    "rank": 1471,
+    "count": 19926
+  },
+  {
+    "form": "anillo",
+    "rank": 1472,
+    "count": 19914
+  },
+  {
+    "form": "muestra",
+    "rank": 1473,
+    "count": 19899
+  },
+  {
+    "form": "viejos",
+    "rank": 1474,
+    "count": 19880
+  },
+  {
+    "form": "cálmate",
+    "rank": 1475,
+    "count": 19869
+  },
+  {
+    "form": "soldado",
+    "rank": 1476,
+    "count": 19850
+  },
+  {
+    "form": "vuestro",
+    "rank": 1477,
+    "count": 19849
+  },
+  {
+    "form": "memoria",
+    "rank": 1478,
+    "count": 19835
+  },
+  {
+    "form": "escrito",
+    "rank": 1479,
+    "count": 19790
+  },
+  {
+    "form": "conversación",
+    "rank": 1480,
+    "count": 19789
+  },
+  {
+    "form": "saliendo",
+    "rank": 1481,
+    "count": 19780
+  },
+  {
+    "form": "turno",
+    "rank": 1482,
+    "count": 19775
+  },
+  {
+    "form": "refieres",
+    "rank": 1483,
+    "count": 19763
+  },
+  {
+    "form": "asuntos",
+    "rank": 1484,
+    "count": 19718
+  },
+  {
+    "form": "pequeños",
+    "rank": 1485,
+    "count": 19702
+  },
+  {
+    "form": "caer",
+    "rank": 1486,
+    "count": 19702
+  },
+  {
+    "form": "copa",
+    "rank": 1487,
+    "count": 19690
+  },
+  {
+    "form": "t",
+    "rank": 1488,
+    "count": 19679
+  },
+  {
+    "form": "preocupado",
+    "rank": 1489,
+    "count": 19667
+  },
+  {
+    "form": "taxi",
+    "rank": 1490,
+    "count": 19650
+  },
+  {
+    "form": "camión",
+    "rank": 1491,
+    "count": 19634
+  },
+  {
+    "form": "tranquila",
+    "rank": 1492,
+    "count": 19619
+  },
+  {
+    "form": "prefiero",
+    "rank": 1493,
+    "count": 19609
+  },
+  {
+    "form": "estén",
+    "rank": 1494,
+    "count": 19601
+  },
+  {
+    "form": "trampa",
+    "rank": 1496,
+    "count": 19579
+  },
+  {
+    "form": "películas",
+    "rank": 1497,
+    "count": 19558
+  },
+  {
+    "form": "subir",
+    "rank": 1498,
+    "count": 19547
+  },
+  {
+    "form": "dientes",
+    "rank": 1499,
+    "count": 19545
+  },
+  {
+    "form": "responsable",
+    "rank": 1500,
+    "count": 19542
+  },
+  {
+    "form": "bienvenida",
+    "rank": 1501,
+    "count": 19541
+  },
+  {
+    "form": "red",
+    "rank": 1502,
+    "count": 19479
+  },
+  {
+    "form": "llame",
+    "rank": 1503,
+    "count": 19446
+  },
+  {
+    "form": "leche",
+    "rank": 1504,
+    "count": 19432
+  },
+  {
+    "form": "reloj",
+    "rank": 1505,
+    "count": 19423
+  },
+  {
+    "form": "cuentas",
+    "rank": 1506,
+    "count": 19421
+  },
+  {
+    "form": "empresa",
+    "rank": 1507,
+    "count": 19402
+  },
+  {
+    "form": "contrario",
+    "rank": 1508,
+    "count": 19381
+  },
+  {
+    "form": "papa",
+    "rank": 1509,
+    "count": 19378
+  },
+  {
+    "form": "volverá",
+    "rank": 1510,
+    "count": 19365
+  },
+  {
+    "form": "encantado",
+    "rank": 1511,
+    "count": 19360
+  },
+  {
+    "form": "preguntar",
+    "rank": 1512,
+    "count": 19356
+  },
+  {
+    "form": "héroe",
+    "rank": 1513,
+    "count": 19355
+  },
+  {
+    "form": "victoria",
+    "rank": 1514,
+    "count": 19326
+  },
+  {
+    "form": "restaurante",
+    "rank": 1515,
+    "count": 19306
+  },
+  {
+    "form": "yendo",
+    "rank": 1516,
+    "count": 19306
+  },
+  {
+    "form": "decidido",
+    "rank": 1518,
+    "count": 19271
+  },
+  {
+    "form": "oiga",
+    "rank": 1519,
+    "count": 19263
+  },
+  {
+    "form": "volar",
+    "rank": 1520,
+    "count": 19251
+  },
+  {
+    "form": "código",
+    "rank": 1521,
+    "count": 19211
+  },
+  {
+    "form": "árbol",
+    "rank": 1522,
+    "count": 19203
+  },
+  {
+    "form": "quiénes",
+    "rank": 1523,
+    "count": 19174
+  },
+  {
+    "form": "ruido",
+    "rank": 1524,
+    "count": 19163
+  },
+  {
+    "form": "gato",
+    "rank": 1525,
+    "count": 19159
+  },
+  {
+    "form": "cayó",
+    "rank": 1526,
+    "count": 19147
+  },
+  {
+    "form": "ibas",
+    "rank": 1527,
+    "count": 19146
+  },
+  {
+    "form": "sonido",
+    "rank": 1528,
+    "count": 19129
+  },
+  {
+    "form": "hubiese",
+    "rank": 1529,
+    "count": 19124
+  },
+  {
+    "form": "coger",
+    "rank": 1530,
+    "count": 19110
+  },
+  {
+    "form": "vendrá",
+    "rank": 1531,
+    "count": 19101
+  },
+  {
+    "form": "vender",
+    "rank": 1532,
+    "count": 19079
+  },
+  {
+    "form": "alguno",
+    "rank": 1533,
+    "count": 19078
+  },
+  {
+    "form": "pasada",
+    "rank": 1534,
+    "count": 19073
+  },
+  {
+    "form": "tanta",
+    "rank": 1535,
+    "count": 19052
+  },
+  {
+    "form": "corriendo",
+    "rank": 1536,
+    "count": 19048
+  },
+  {
+    "form": "muere",
+    "rank": 1537,
+    "count": 19031
+  },
+  {
+    "form": "naturaleza",
+    "rank": 1538,
+    "count": 19025
+  },
+  {
+    "form": "herido",
+    "rank": 1539,
+    "count": 19006
+  },
+  {
+    "form": "imagen",
+    "rank": 1541,
+    "count": 19000
+  },
+  {
+    "form": "millón",
+    "rank": 1542,
+    "count": 18990
+  },
+  {
+    "form": "cabo",
+    "rank": 1544,
+    "count": 18959
+  },
+  {
+    "form": "silla",
+    "rank": 1545,
+    "count": 18949
+  },
+  {
+    "form": "colegio",
+    "rank": 1546,
+    "count": 18944
+  },
+  {
+    "form": "vayamos",
+    "rank": 1547,
+    "count": 18921
+  },
+  {
+    "form": "lucha",
+    "rank": 1549,
+    "count": 18904
+  },
+  {
+    "form": "caballero",
+    "rank": 1550,
+    "count": 18880
+  },
+  {
+    "form": "hielo",
+    "rank": 1551,
+    "count": 18862
+  },
+  {
+    "form": "vengan",
+    "rank": 1552,
+    "count": 18853
+  },
+  {
+    "form": "pan",
+    "rank": 1553,
+    "count": 18824
+  },
+  {
+    "form": "momentos",
+    "rank": 1554,
+    "count": 18814
+  },
+  {
+    "form": "prensa",
+    "rank": 1555,
+    "count": 18808
+  },
+  {
+    "form": "malas",
+    "rank": 1556,
+    "count": 18806
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "version": "2026-12-02-provisional",
+  "requiredReadingCoverage": 1,
+  "corpusTokenCoverage": 0.98,
+  "referenceTokenCoverage": 0.95,
+  "maxNewFormsPerRun": 2000,
+  "batchSize": 25,
+  "minimumReferenceGainPer500Forms": 0.0005,
+  "intervalSeconds": 300,
+  "meaning": "Provisional lookup-availability targets, not a certification of translation accuracy or learner comprehension. Required readings are the built-in example and the latest saved reading. Reference coverage uses the pinned subtitle list only."
+}
