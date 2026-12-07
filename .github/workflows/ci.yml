@@ -14,6 +14,9 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
+        with:
+          # Fetch the advertised event ref rather than the event's raw commit ID.
+          ref: ${{ github.ref }}
       - uses: actions/setup-node@v5
         with:
           node-version-file: .nvmrc
