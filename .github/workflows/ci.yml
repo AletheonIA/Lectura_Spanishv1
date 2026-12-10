@@ -1,0 +1,33 @@
+name: Lectura checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      # This repository advertises SHA-256 objects over Git transport.
+      GIT_DEFAULT_HASH: sha256
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          # Fetch the advertised event ref rather than the event's raw commit ID.
+          ref: ${{ github.ref }}
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run test:local
+      - run: npm run lint:local
+      - run: npx --no-install tsc --noEmit
+      - run: npx --no-install tsc -p translation-service/tsconfig.json
+      - run: npm run build:local
+      - run: node --experimental-strip-types --test tests/rendered-html.test.mjs

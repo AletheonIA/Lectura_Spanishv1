@@ -1,0 +1,338 @@
+[
+  {
+    "form": "del",
+    "count": 1398274,
+    "rank": 31,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "al",
+    "count": 1311313,
+    "rank": 35,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "sólo",
+    "count": 645307,
+    "rank": 73,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "fin",
+    "count": 92202,
+    "rank": 386,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "ok",
+    "count": 83303,
+    "rank": 433,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "john",
+    "count": 60502,
+    "rank": 562,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "aqui",
+    "count": 59607,
+    "rank": 566,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "jack",
+    "count": 55409,
+    "rank": 597,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "the",
+    "count": 49427,
+    "rank": 670,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "sam",
+    "count": 47235,
+    "rank": 691,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "s",
+    "count": 44848,
+    "rank": 716,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "york",
+    "count": 43701,
+    "rank": 728,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "asi",
+    "count": 41927,
+    "rank": 757,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "vosotros",
+    "count": 40984,
+    "rank": 774,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "i",
+    "count": 40849,
+    "rank": 780,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "michael",
+    "count": 40463,
+    "rank": 787,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "charlie",
+    "count": 39266,
+    "rank": 809,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "joe",
+    "count": 39180,
+    "rank": 811,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "david",
+    "count": 38301,
+    "rank": 824,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "io",
+    "count": 38259,
+    "rank": 825,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "frank",
+    "count": 37760,
+    "rank": 835,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "george",
+    "count": 37684,
+    "rank": 839,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "tom",
+    "count": 37183,
+    "rank": 849,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "mike",
+    "count": 34931,
+    "rank": 887,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "peter",
+    "count": 30654,
+    "rank": 999,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "paul",
+    "count": 30331,
+    "rank": 1009,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "you",
+    "count": 29026,
+    "rank": 1063,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "ben",
+    "count": 28529,
+    "rank": 1078,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "tí",
+    "count": 27519,
+    "rank": 1114,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "henry",
+    "count": 27489,
+    "rank": 1117,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "max",
+    "count": 26957,
+    "rank": 1129,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "james",
+    "count": 26891,
+    "rank": 1132,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "ia",
+    "count": 26275,
+    "rank": 1152,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "harry",
+    "count": 25872,
+    "rank": 1161,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "jesús",
+    "count": 25704,
+    "rank": 1170,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "jimmy",
+    "count": 24771,
+    "rank": 1196,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "bill",
+    "count": 24726,
+    "rank": 1199,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "mary",
+    "count": 24319,
+    "rank": 1226,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "danny",
+    "count": 24099,
+    "rank": 1241,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "jim",
+    "count": 23953,
+    "rank": 1244,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "londres",
+    "count": 23049,
+    "rank": 1294,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "steve",
+    "count": 23026,
+    "rank": 1297,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "nick",
+    "count": 22372,
+    "rank": 1330,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "alex",
+    "count": 22130,
+    "rank": 1343,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "jane",
+    "count": 21517,
+    "rank": 1373,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "sarah",
+    "count": 21371,
+    "rank": 1379,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "um",
+    "count": 21215,
+    "rank": 1387,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "johnny",
+    "count": 21109,
+    "rank": 1392,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "fbi",
+    "count": 21044,
+    "rank": 1398,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "tommy",
+    "count": 20475,
+    "rank": 1426,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "ray",
+    "count": 20224,
+    "rank": 1445,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "billy",
+    "count": 19589,
+    "rank": 1495,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "richard",
+    "count": 19272,
+    "rank": 1517,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "ei",
+    "count": 19002,
+    "rank": 1540,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "will",
+    "count": 18967,
+    "rank": 1543,
+    "reason": "No supported, validated dictionary analysis"
+  },
+  {
+    "form": "estan",
+    "count": 18914,
+    "rank": 1548,
+    "reason": "No supported, validated dictionary analysis"
+  }
+]

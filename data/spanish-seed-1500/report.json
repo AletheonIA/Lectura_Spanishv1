@@ -1,0 +1,32 @@
+{
+  "words": 1500,
+  "analyses": 2623,
+  "definitions": 11159,
+  "lastFrequencyRank": 1556,
+  "excluded": 56,
+  "sourceRecords": 811049,
+  "sourceManifest": [
+    {
+      "name": "es-frequency.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2016/es/es_50k.txt",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Hermit Dave / FrequencyWords, OpenSubtitles 2016",
+      "downloadedAt": "2026-09-09T18:42:24.015Z",
+      "lastModified": null,
+      "uncompressedBytes": 657241,
+      "uncompressedSha256": "da9184e2c0a3049f571ab351a679c88b4962b95290778cbc11a297c5e56c702c"
+    },
+    {
+      "name": "kaikki-spanish.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "English Wiktionary contributors; Kaikki.org / Wiktextract",
+      "gzip": true,
+      "downloadedAt": "2026-09-09T18:42:38.529Z",
+      "lastModified": "Sun, 06 Sep 2026 10:23:57 GMT",
+      "uncompressedBytes": 1037533133,
+      "uncompressedSha256": "b18bc335802aa0ff4839a4c00794a771369ae46487e0720babb1696c7c022651"
+    }
+  ],
+  "policy": "Dictionary-backed automated validation with sample audit; not a claim of individual human review. Inflected entries explicitly label inherited definitions as base meanings. Names, unsupported analyses, archaic/obsolete senses and unresolved references are excluded. Maximum 20 definitions per analysis."
+}

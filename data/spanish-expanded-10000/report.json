@@ -1,0 +1,1516 @@
+{
+  "targetFrequencyForms": 10000,
+  "frequencyForms": 10000,
+  "linkedLemmaForms": 1048,
+  "words": 11048,
+  "distinctLemmas": 6072,
+  "analyses": 16333,
+  "definitions": 58332,
+  "lastFrequencyRank": 11377,
+  "excluded": 1377,
+  "sourceRecords": 811049,
+  "sourceManifest": [
+    {
+      "name": "es-frequency.txt",
+      "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2016/es/es_50k.txt",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Hermit Dave / FrequencyWords, OpenSubtitles 2016",
+      "downloadedAt": "2026-09-09T18:42:24.015Z",
+      "lastModified": null,
+      "uncompressedBytes": 657241,
+      "uncompressedSha256": "da9184e2c0a3049f571ab351a679c88b4962b95290778cbc11a297c5e56c702c"
+    },
+    {
+      "name": "kaikki-spanish.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "English Wiktionary contributors; Kaikki.org / Wiktextract",
+      "gzip": true,
+      "downloadedAt": "2026-09-09T18:42:38.529Z",
+      "lastModified": "Sun, 06 Sep 2026 10:23:57 GMT",
+      "uncompressedBytes": 1037533133,
+      "uncompressedSha256": "b18bc335802aa0ff4839a4c00794a771369ae46487e0720babb1696c7c022651"
+    }
+  ],
+  "sourceIntegrityVerified": true,
+  "frequencyListCoverage": {
+    "eligibleForms": 49927,
+    "eligibleTokens": 348308011,
+    "coveredTokens": 321481213,
+    "weightedPercent": 92.29796698531864,
+    "uniqueCoveredForms": 10513
+  },
+  "meaningLimitAnalyses": [
+    {
+      "form": "vamos",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "vamos",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "fue",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "voy",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "va",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "ir",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "vas",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "fuera",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasa",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasa",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "ve",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasado",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salir",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "vaya",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "vaya",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "van",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasó",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "iba",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "ves",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasar",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "da",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "da",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomar",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "toma",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "toma",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "fui",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "vete",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dar",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "ido",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dame",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasando",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "fueron",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "medio",
+      "lemma": "medio",
+      "partOfSpeech": "noun"
+    },
+    {
+      "form": "iré",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dio",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "di",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "paso",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dado",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "cuarto",
+      "lemma": "cuarto",
+      "partOfSpeech": "noun"
+    },
+    {
+      "form": "irme",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "darle",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "fuiste",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pelo",
+      "lemma": "pelar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pase",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pase",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dan",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sal",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salió",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "vámonos",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "das",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "vayas",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sale",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dale",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "doy",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "daré",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacar",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "irse",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "irnos",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "iremos",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "darme",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "darte",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salida",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "irte",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomó",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "vayan",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "vayan",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tome",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tome",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "irá",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dando",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "fuimos",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomado",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salga",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salga",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salido",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomando",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dieron",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saliendo",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "yendo",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "ibas",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasada",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "vayamos",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "vayamos",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasará",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echar",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "diste",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "date",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dará",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomé",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "fuese",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dé",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dé",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levántate",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasé",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "fueras",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomas",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "iban",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "íbamos",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saca",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saca",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomo",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "irás",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomaré",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "des",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saldrá",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salgan",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salgan",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasan",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "daría",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "den",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "den",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasamos",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "fueran",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "vais",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levanta",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levanta",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "medios",
+      "lemma": "medio",
+      "partOfSpeech": "noun"
+    },
+    {
+      "form": "iría",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salimos",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salí",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salí",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echo",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasaba",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacado",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacó",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saco",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "daba",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salgamos",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salgamos",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomamos",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salen",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "darles",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salgo",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "chino",
+      "lemma": "chino",
+      "partOfSpeech": "noun"
+    },
+    {
+      "form": "darnos",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomen",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomen",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "damos",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sales",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echa",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echa",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "irán",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echado",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasara",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacaste",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "deme",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasaría",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomará",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasen",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasen",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasas",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levantar",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "váyanse",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasaron",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "váyase",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomaste",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salieron",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tómalo",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomes",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "diera",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "daremos",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "darse",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dámelo",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pico",
+      "lemma": "picar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacarlo",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dimos",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "toman",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "darán",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "velas",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salgas",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salía",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saqué",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacarte",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tómate",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saque",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saque",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomaron",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "vela",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saliste",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasaste",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "id",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pases",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomaremos",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echó",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saldremos",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echarle",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "danos",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "cuartos",
+      "lemma": "cuarto",
+      "partOfSpeech": "noun"
+    },
+    {
+      "form": "pasaré",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "darás",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levantado",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levante",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levante",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomemos",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomemos",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "fuéramos",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacarme",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacando",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saldré",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacaré",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacaron",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacas",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "ida",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "eche",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "eche",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacamos",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "demos",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "demos",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levantarse",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echaré",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saliera",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pásame",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacarle",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomate",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomarlo",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dada",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echas",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomarme",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echaron",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levantó",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saquen",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saquen",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasaremos",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomaba",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasarme",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacarla",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echando",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomarte",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levantarme",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomaría",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dándole",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "eché",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dados",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "denme",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saldrás",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dámela",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sácame",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomada",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echarme",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sácalo",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salidas",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "velo",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomarse",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saldría",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levanto",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomara",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levanten",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levanten",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "denle",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "iros",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "iros",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levantarte",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasemos",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasemos",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pica",
+      "lemma": "picar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pica",
+      "lemma": "picar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacaremos",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "daban",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacan",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echamos",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dales",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levanté",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salid",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "irías",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dele",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saldrán",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echarte",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echemos",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echemos",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dese",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasados",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasarán",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echen",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echen",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasadas",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "saques",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomarnos",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "echan",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "darías",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "dadas",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "levantes",
+      "lemma": "levantar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "démosle",
+      "lemma": "dar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "picado",
+      "lemma": "picar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "eches",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tómala",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "échale",
+      "lemma": "echar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "sacarlos",
+      "lemma": "sacar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pasarte",
+      "lemma": "pasar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "vayámonos",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "salirse",
+      "lemma": "salir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "tomarla",
+      "lemma": "tomar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "iríamos",
+      "lemma": "ir",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "pelar",
+      "lemma": "pelar",
+      "partOfSpeech": "verb"
+    },
+    {
+      "form": "picar",
+      "lemma": "picar",
+      "partOfSpeech": "verb"
+    }
+  ],
+  "policy": "Source-backed automatic validation with linguistic regression audit, not individual human review. Inflections preserve attested grammar and labelled base meanings. Coverage refers only to the pinned subtitle frequency list, not all Spanish. Analyses at the 20-meaning cap are reported as potential truncation."
+}

@@ -1,0 +1,80 @@
+{
+  "verifiedWords": 1500,
+  "readerSamples": [
+    {
+      "word": "sí",
+      "analyses": 4,
+      "lemmas": [
+        "sí"
+      ]
+    },
+    {
+      "word": "si",
+      "analyses": 1,
+      "lemmas": [
+        "si"
+      ]
+    },
+    {
+      "word": "él",
+      "analyses": 1,
+      "lemmas": [
+        "él"
+      ]
+    },
+    {
+      "word": "el",
+      "analyses": 2,
+      "lemmas": [
+        "el"
+      ]
+    },
+    {
+      "word": "fui",
+      "analyses": 2,
+      "lemmas": [
+        "ser",
+        "ir"
+      ]
+    },
+    {
+      "word": "estaban",
+      "analyses": 1,
+      "lemmas": [
+        "estar"
+      ]
+    },
+    {
+      "word": "banco",
+      "analyses": 2,
+      "lemmas": [
+        "banco",
+        "bancar"
+      ]
+    },
+    {
+      "word": "tengo",
+      "analyses": 1,
+      "lemmas": [
+        "tener"
+      ]
+    },
+    {
+      "word": "casa",
+      "analyses": 3,
+      "lemmas": [
+        "casa",
+        "casar"
+      ]
+    },
+    {
+      "word": "año",
+      "analyses": 1,
+      "lemmas": [
+        "año"
+      ]
+    }
+  ],
+  "verifiedAt": "2026-09-09T19:40:28.959Z",
+  "liveModelCalls": 0
+}
